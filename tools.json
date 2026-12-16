@@ -1,0 +1,127 @@
+{
+  "tools": [
+    {
+      "name": "Scrubline",
+      "platform": "Desktop · Android",
+      "summary": "Truly removes sensitive words from PDFs, Word files, scans and images. Everything stays on your device.",
+      "problem": "Covering text with a black box doesn't delete it: the words are still inside the file. And you can't safely hand documents to an AI if you aren't sure what travels with them.",
+      "why": "I wanted to pass my documents, and other people's, to an AI and be sure none of their data goes with them. In Scrubline the redacted text is removed from the file, not just hidden.",
+      "repo": "https://github.com/Bagareal/Scrubline",
+      "group": "AI & documents",
+      "glyph": "Sc"
+    },
+    {
+      "name": "Viewer-3D",
+      "platform": "Web",
+      "summary": "A 3D viewer in the browser for AI image and video references. Opens STEP, GLB, OBJ and STL.",
+      "problem": "In some companies desktop AI apps like Claude Code are still banned, so the 3D renders you'd make in Blender or KeyShot as references for generative AI can't be done with an AI at your side.",
+      "why": "Viewer-3D runs in a browser tab, so there is nothing to install. Pick a view, save images with masks, export camera moves and animations. It's more manual, because the AI can't drive it, unless you install the server that's already in the repo. The re-skin steps are <a href=\"https://github.com/Bagareal/myskills\">skills of mine</a>: copy them from my repo or write your own.",
+      "repo": "https://github.com/Bagareal/viewer-3D",
+      "live": "https://bagareal.github.io/viewer-3D/",
+      "group": "3D & images",
+      "glyph": "3D"
+    },
+    {
+      "name": "STEP2GLB",
+      "platform": "Desktop · companion to Viewer-3D",
+      "summary": "A portable converter from STEP to GLB for large CAD files. No install, no admin rights.",
+      "problem": "A viewer that runs in the browser is limited by the size of the file. Past about 100 MB, a STEP file is too heavy for it.",
+      "why": "To stay independent on conversion. Convert once with STEP2GLB, keeping the parts separate, and the GLB opens instantly in Viewer-3D, with the parts list and the exploded view.",
+      "repo": "https://github.com/Bagareal/step2glb",
+      "group": "3D & images",
+      "glyph": "→G"
+    },
+    {
+      "name": "Wall Recolor",
+      "platform": "Web",
+      "summary": "Recolors the walls in your photos with any Pantone, hex or RGB colour. The AI runs in your browser.",
+      "problem": "Trying a wall colour on a photo means masking it by hand, or sending your photos to someone's server.",
+      "why": "The photos, the models and the rendering stay on your computer. It finds the wall, keeps the light and shadows, and exports at full resolution, or as a PSD with a mask.",
+      "repo": "https://github.com/Bagareal/Wall-Recolor",
+      "live": "https://bagareal.github.io/Wall-Recolor/",
+      "group": "3D & images",
+      "glyph": "Wr"
+    },
+    {
+      "name": "BOINC Monitor Dashboard",
+      "platform": "Self-hosted",
+      "summary": "A web dashboard for a BOINC client: live tasks, hardware stats and a permanent transfer history.",
+      "problem": "To check a machine that runs BOINC on its own you have to open BOINC Manager and reconnect every time, and BOINC itself prunes its history.",
+      "why": "An always-on page you can open from any browser on your network, with a history that never disappears.",
+      "repo": "https://github.com/Bagareal/BOINC---Monitor-Dashboard",
+      "group": "Homelab",
+      "glyph": "Bo"
+    },
+    {
+      "name": "Video Transcript",
+      "platform": "Android · Desktop",
+      "summary": "From a YouTube video to the transcript in your favourite AI, in two taps.",
+      "problem": "Getting a video into an AI chat usually means copying the link, opening another tool, pasting, copying the text, and typing your instructions again.",
+      "why": "Hit Share in YouTube and pick the app: the transcript starts by itself. Save prefixes, plain text or the call to a skill you use, and send everything straight to Claude, ChatGPT, Gemini or Perplexity. No server, no account.",
+      "repo": "https://github.com/Bagareal/video-transcript",
+      "group": "AI & documents",
+      "glyph": "Vt"
+    },
+    {
+      "name": "Free For Real",
+      "platform": "Web",
+      "summary": "A collection of free browser games. No ads, no payments, no tracking.",
+      "problem": "Free games are usually wrapped in ads and in-app purchases.",
+      "why": "Open a link and play. An account is optional, with just a nickname and no email, and once loaded the games work offline.",
+      "repo": "https://github.com/Bagareal/games",
+      "live": "http://freeforreal.app/",
+      "group": "Homelab",
+      "glyph": "Ff"
+    },
+    {
+      "name": "Dreame Simple App",
+      "platform": "Android",
+      "summary": "A simpler app for Dreame robot vacuums: big buttons, plain words, only your shortcuts.",
+      "problem": "The original app can do so much that someone who only wants to say \"vacuum the bedrooms\" gets lost among maps, schedules and settings, and a wrong tap can change something hard to undo.",
+      "why": "It does only what's needed day to day: it lists your saved shortcuts, starts one after a clear \"are you sure?\", and pauses or sends the robot home. It uses the same account, so the original app keeps working.",
+      "repo": "https://github.com/Bagareal/dreame-simple-app",
+      "group": "Homelab",
+      "glyph": "Dr"
+    },
+    {
+      "name": "Asclepio",
+      "platform": "Homelab · ESP32",
+      "summary": "Wakes your homelab servers back up when the power returns after an outage.",
+      "problem": "Servers behind a UPS never see the power go away, so \"restore on AC power loss\" never fires and they stay off after a shutdown.",
+      "why": "A small ESP32 on a normal wall outlet, not on the UPS, really loses power during the outage. When mains comes back it boots and wakes the servers, with no help from NUT or from any machine that might be down.",
+      "repo": "https://github.com/Bagareal/Asclepio",
+      "group": "Homelab",
+      "glyph": "As"
+    },
+    {
+      "name": "Homie",
+      "platform": "Self-hosted",
+      "summary": "A homelab dashboard with all your services in one place.",
+      "problem": "Services scattered across ports and tabs, and dashboards that want you to edit config files to change anything.",
+      "why": "Add, edit and reorder services and groups by dragging, all from the web interface. It installs on Proxmox with one command and has a login.",
+      "repo": "https://github.com/Bagareal/homie",
+      "group": "Homelab",
+      "glyph": "Ho"
+    },
+    {
+      "name": "Contact Email Finder",
+      "platform": "Bookmarklet",
+      "summary": "Finds a website's public contact email when it's hidden or hard to locate.",
+      "problem": "You need to reach a company, but the site has no visible email, a contact form that goes nowhere, and a Contact link buried three clicks deep.",
+      "why": "It checks a small, targeted set of places, such as contact and legal pages, the footer and the sitemap, instead of crawling the whole site. It saves a few minutes of clicking.",
+      "repo": "https://github.com/Bagareal/Contact-Email-Finder-targeted---Bookemarklet",
+      "group": "AI & documents",
+      "glyph": "@"
+    },
+    {
+      "name": "myL7PRO",
+      "platform": "Desktop",
+      "summary": "An open, offline app for the MCHOSE L7 Pro mouse, with a profile per program.",
+      "problem": "Daily use of the mouse depends on the official web driver.",
+      "why": "A desktop app that handles profiles, DPI, performance and keys, and switches the profile by itself depending on the program in the foreground. No network access.",
+      "repo": "https://github.com/Bagareal/myL7PRO",
+      "group": "Homelab",
+      "glyph": "L7"
+    }
+  ]
+}
