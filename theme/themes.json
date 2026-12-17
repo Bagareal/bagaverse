@@ -1,15 +1,15 @@
 {
   "themes": [
     {
-      "id": "riso-zine",
-      "name": "Riso Zine",
+      "id": "overprint-zine",
+      "name": "Overprint Zine",
       "date": "2026-12-17",
-      "screenshot": "riso-zine.png",
+      "screenshot": "overprint-zine.png",
       "fonts": [
         "Dela Gothic One",
         "Zen Kaku Gothic New"
       ],
-      "style": "A two-ink risograph zine: paper grain, halftone dots, fluorescent pink and blue overprint and tilted stickers.",
+      "style": "A two-ink print zine: paper grain, halftone dots, fluorescent pink and blue overprint and tilted stickers.",
       "current": true,
       "lang": "ja",
       "language": "Japanese",

@@ -39,4 +39,4 @@ The top of every page shows the current theme and the current language.
 | Theme | Date | Language | Screenshot |
 | --- | --- | --- | --- |
 | Galaxy | 2026-12-17 | English | [theme/galaxy.png](theme/galaxy.png) |
-| Riso Zine | 2026-12-17 | Japanese | [theme/riso-zine.png](theme/riso-zine.png) |
+| Overprint Zine | 2026-12-17 | Japanese | [theme/overprint-zine.png](theme/overprint-zine.png) |
