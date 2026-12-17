@@ -60,15 +60,15 @@ def page(title, desc, body, cls="", extra_head="", scripts=""):
 <meta name="description" content="{e(desc)}">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500&family=JetBrains+Mono:wght@400;700&family=Press+Start+2P&family=VT323&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 {extra_head}
 </head>
 <body class="{cls}">
 <header class="top">
-<a class="logo" href="index.html">baga<span>verse</span></a>
 {bar}
-<nav>{{NAV}}</nav>
+<div class="bar2"><a class="logo" href="index.html">baga<span>verse</span></a>
+<nav>{{NAV}}</nav></div>
 </header>
 {body}
 {scripts}
@@ -82,40 +82,36 @@ def nav(active):
     return s + f'<a href="{GH}">{e(UI["github"])} ↗</a>'
 
 def row(i, t):
-    tags = "".join(f"<span>{e(x.strip())}</span>" for x in t["platform"].split("·"))
+    tags = "".join(f"<li>{e(x.strip())}</li>" for x in t["platform"].split("·"))
     live = f'<a class="btn live" href="{t["live"]}">{e(UI["try"])} ↗</a>' if t.get("live") else ""
-    return f"""<article class="row" id="{t["slug"]}">
-<div class="id"><span class="n">{i:02d}</span><h3>{e(t["name"])}</h3><div class="tags">{tags}</div>
-<div class="links">{live}<a class="btn" href="{t["repo"]}">{e(UI["source"])} ↗</a></div></div>
-<div class="info"><p class="sum">{e(t["summary"])}</p>
-<div class="cols"><div><h4>{e(UI["problem"])}</h4><p>{e(t["problem"])}</p></div><div><h4>{e(UI["why"])}</h4><p>{t["why"]}</p></div></div></div>
+    return f"""<article class="card c{i % 4}" id="{t["slug"]}">
+<span class="n" aria-hidden="true">{i:02d}</span>
+<p class="grp">{e(t["group"])}</p>
+<h2>{e(t["name"])}</h2>
+<ul class="tags">{tags}</ul>
+<p class="sum">{e(t["summary"])}</p>
+<h3>{e(UI["problem"])}</h3><p>{e(t["problem"])}</p>
+<h3>{e(UI["why"])}</h3><p>{t["why"]}</p>
+<p class="links">{live}<a class="btn" href="{t["repo"]}">{e(UI["source"])} ↗</a></p>
 </article>"""
 
 tools = data["tools"]
 groups = []
 for t in tools:
     if t["group"] not in groups: groups.append(t["group"])
-ui_js = {k: UI[k] for k in ("problem", "why", "try", "source", "close")}
-payload = json.dumps({"tools": tools, "groups": groups, "ui": ui_js}, ensure_ascii=False).replace("</", "<\\/")
-
 index_body = f"""<main>
-<div id="stage" aria-label="{e(UI["universe"])}">
-<canvas id="cv" aria-hidden="true"></canvas>
-<div id="labels" aria-hidden="true"></div>
-<div class="intro"><p class="prompt">$ ls /universe</p><h1>{br(UI["headline"])}</h1></div>
-<div class="hud"><nav id="idx" hidden></nav><p class="hint2">{e(UI["hint"].format(n=len(tools)))}</p><canvas id="mini" width="132" height="84" aria-label="{e(UI["minimap"])}"></canvas><div class="row2"><button id="idxbtn" type="button" aria-expanded="false">&#9636; {e(UI["index"])}</button><button id="zout" type="button" aria-label="{e(UI["zoom_out"])}">&minus;</button><button id="zin" type="button" aria-label="{e(UI["zoom_in"])}">+</button><button id="zfit" type="button">{e(UI["fit"])}</button></div></div>
-</div>
-<aside id="panel" aria-live="polite" aria-hidden="true"></aside>
-<section id="list" class="list"><div class="wrap">
-<div class="listhead"><p class="prompt">$ ls /tools</p><h1>{flat(UI["headline"])}</h1></div>
-{''.join(row(i+1, t) for i, t in enumerate(tools))}
+<section class="hero"><div class="wrap">
+<p class="stamp">{e(UI["universe"])}</p>
+<h1>{br(UI["headline"])}</h1>
+<p class="count">{e(UI["hint"].format(n=len(tools)))}</p>
 </div></section>
-</main>
-<script type="application/json" id="data">{payload}</script>
-<script src="app.js"></script>"""
+<section class="grid wrap" aria-label="{e(UI["tools"])}">
+{''.join(row(i+1, t) for i, t in enumerate(tools))}
+</section>
+</main>"""
 
-about_body = f"""<main class="about"><div class="wrap narrow">
-<p class="prompt">$ cat about.txt</p>
+about_body = f"""<main class="about"><div class="wrap narrow sheet">
+<p class="stamp">{e(UI["about"])}</p>
 <h1>{e(UI["about_h1"])}</h1>
 <p class="lead">{e(UI["about_lead"])}</p>
 <h2>{e(UI["about_why_h"])}</h2>
