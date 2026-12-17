@@ -2,6 +2,7 @@
   const body = document.body;
   body.classList.add('js', 'map');
   const D = JSON.parse(document.getElementById('data').textContent);
+  const U = Object.assign({ close: 'Close', problem: 'The problem', why: 'Why I made it', try: 'Try it', source: 'Source' }, D.ui);
   const tools = D.tools, groups = D.groups;
   const stage = document.getElementById('stage'), cv = document.getElementById('cv');
   const ctx = cv.getContext('2d', { alpha: false });
@@ -541,13 +542,13 @@
   /* ---------- panel / index / toggle / zoom buttons ---------- */
   function render(tl) {
     panel.innerHTML =
-      '<button class="x" type="button" aria-label="Close">✕</button>' +
+      '<button class="x" type="button" aria-label="' + esc(U.close) + '">✕</button>' +
       '<p class="g">' + esc(tl.group) + '</p><h2>' + esc(tl.name) + '</h2>' +
       '<div class="tags">' + tl.platform.split('·').map(s => '<span>' + esc(s.trim()) + '</span>').join('') + '</div>' +
       '<p class="sum">' + esc(tl.summary) + '</p>' +
-      '<h4>The problem</h4><p class="t">' + esc(tl.problem) + '</p>' +
-      '<h4>Why I made it</h4><p class="t">' + tl.why + '</p>' +
-      '<div class="links">' + (tl.live ? '<a class="btn live" href="' + tl.live + '">Try it ↗</a>' : '') + '<a class="btn" href="' + tl.repo + '">Source ↗</a></div>';
+      '<h4>' + esc(U.problem) + '</h4><p class="t">' + esc(tl.problem) + '</p>' +
+      '<h4>' + esc(U.why) + '</h4><p class="t">' + tl.why + '</p>' +
+      '<div class="links">' + (tl.live ? '<a class="btn live" href="' + tl.live + '">' + esc(U.try) + ' ↗</a>' : '') + '<a class="btn" href="' + tl.repo + '">' + esc(U.source) + ' ↗</a></div>';
     panel.querySelector('.x').addEventListener('click', () => select(null));
   }
   function select(slug) {
