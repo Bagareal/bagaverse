@@ -1,0 +1,13 @@
+{
+  "themes": [
+    {
+      "id": "galaxy",
+      "name": "Galaxy",
+      "date": "2026-12-17",
+      "screenshot": "galaxy.png",
+      "fonts": ["Press Start 2P", "VT323", "IBM Plex Sans"],
+      "style": "Dark pixel-art galaxy you can drag and zoom, one procedural planet per tool.",
+      "current": true
+    }
+  ]
+}
