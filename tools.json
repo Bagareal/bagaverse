@@ -122,6 +122,16 @@
       "repo": "https://github.com/Bagareal/myL7PRO",
       "group": "Homelab",
       "glyph": "L7"
+    },
+    {
+      "name": "Air EQ",
+      "platform": "macOS · Windows · Linux · AU, VST3",
+      "summary": "A 6-band parametric EQ plugin with dynamic EQ, Mid/Side, a spectrum analyzer and high-frequency air saturation.",
+      "problem": "A good EQ with dynamic bands and a touch of analog-style air usually means a paid plugin, and one that doesn't look or work the way you want.",
+      "why": "I wanted my own EQ for Logic Pro, with knobs, a dark layout, dynamic bands and a saturator for the highs. It installs with a normal installer, keeps your presets and works in any DAW that loads AU or VST3.",
+      "repo": "https://github.com/Bagareal/Air-EQ",
+      "group": "Audio",
+      "glyph": "Ae"
     }
   ]
 }
