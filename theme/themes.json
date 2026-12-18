@@ -1,6 +1,21 @@
 {
   "themes": [
     {
+      "id": "moss-atlas",
+      "name": "Moss Atlas",
+      "date": "2026-12-19",
+      "screenshot": "moss-atlas.png",
+      "fonts": [
+        "Alegreya",
+        "Alegreya Sans"
+      ],
+      "style": "A hand-catalogued botanical field guide: cream paper, moss green and rust, one pressed sprig drawn in code for every tool.",
+      "current": true,
+      "lang": "el",
+      "language": "Greek",
+      "language_label": "Ελληνικά (Greek)"
+    },
+    {
       "id": "overprint-zine",
       "name": "Overprint Zine",
       "date": "2026-12-17",
@@ -10,7 +25,7 @@
         "Zen Kaku Gothic New"
       ],
       "style": "A two-ink print zine: paper grain, halftone dots, fluorescent pink and blue overprint and tilted stickers.",
-      "current": true,
+      "current": false,
       "lang": "ja",
       "language": "Japanese",
       "language_label": "日本語 (Japanese)"

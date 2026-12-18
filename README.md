@@ -40,3 +40,4 @@ The top of every page shows the current theme and the current language.
 | --- | --- | --- | --- |
 | Galaxy | 2026-12-17 | English | [theme/galaxy.png](theme/galaxy.png) |
 | Overprint Zine | 2026-12-17 | Japanese | [theme/overprint-zine.png](theme/overprint-zine.png) |
+| Moss Atlas | 2026-12-19 | Greek | [theme/moss-atlas.png](theme/moss-atlas.png) |

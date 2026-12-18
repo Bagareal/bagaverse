@@ -1,148 +1,177 @@
 <!doctype html>
-<html lang="ja">
+<html lang="el">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Bagaverse</title>
-<meta name="description" content="ドキュメント、3D、ホームラボなど、実際の問題を解決するオープンソースのツール集。">
+<meta name="description" content="Εργαλεία ανοιχτού κώδικα για πραγματικά προβλήματα: έγγραφα, 3D, homelab και άλλα.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400;0,500;0,700;0,800;1,400;1,700&family=Alegreya+Sans:wght@400;500;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 
 </head>
 <body class="home">
 <header class="top">
-<div class="tbar"><span><i>テーマ</i> Overprint Zine</span><span><i>言語</i> 日本語 (Japanese)</span></div>
-<div class="bar2"><a class="logo" href="index.html">baga<span>verse</span></a>
-<nav><a href="index.html" class=on>ツール</a><a href="about.html">このサイトについて</a><a href="https://github.com/Bagareal">GitHub ↗</a></nav></div>
+<div class="tbar"><span><i>θέμα</i> Moss Atlas</span><span><i>γλώσσα</i> Ελληνικά (Greek)</span></div>
+<div class="bar2"><a class="logo" href="index.html">baga<em>verse</em></a>
+<nav><a href="index.html" class=on>εργαλεία</a><a href="about.html">σχετικά</a><a href="https://github.com/Bagareal">github ↗</a></nav></div>
 </header>
 <main>
 <section class="hero"><div class="wrap">
-<p class="stamp">ツールの宇宙</p>
-<h1>小さな道具で、<br>本物の困りごとを。</h1>
-<p class="count">13個のツール</p>
+<p class="stamp">Οδηγός πεδίου</p>
+<h1>Μικρά εργαλεία για<br>πραγματικά προβλήματα.</h1>
+<p class="count">13 δείγματα, καταγεγραμμένα στο χέρι</p>
 </div></section>
-<section class="grid wrap" aria-label="ツール">
-<article class="card c1" id="scrubline">
-<span class="n" aria-hidden="true">01</span>
-<p class="grp">AIとドキュメント</p>
+<div class="layout wrap">
+<nav class="toc" aria-label="εργαλεία"><ol><li><a href="#scrubline">Scrubline</a></li><li><a href="#viewer-3d">Viewer-3D</a></li><li><a href="#step2glb">STEP2GLB</a></li><li><a href="#wall-recolor">Wall Recolor</a></li><li><a href="#boinc-monitor-dashboard">BOINC Monitor Dashboard</a></li><li><a href="#video-transcript">Video Transcript</a></li><li><a href="#free-for-real">Free For Real</a></li><li><a href="#dreame-simple-app">Dreame Simple App</a></li><li><a href="#asclepio">Asclepio</a></li><li><a href="#homie">Homie</a></li><li><a href="#contact-email-finder">Contact Email Finder</a></li><li><a href="#myl7pro">myL7PRO</a></li><li><a href="#air-eq">Air EQ</a></li></ol></nav>
+<section class="plates">
+<article class="plate p1" id="scrubline">
+<figure class="fig"><span class="n">01</span><svg viewBox="0 0 120 160" aria-hidden="true" focusable="false"><path d="M60 150 C58 110 66 70 60 18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><path d="M57.7 132.0 Q74.2 92.0 90.7 106.0 Q74.2 134.0 57.7 132.0Z" class="leaf" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M61.8 107.0 Q46.3 67.0 30.8 81.0 Q46.3 109.0 61.8 107.0Z" class="leaf" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M58.7 82.0 Q73.2 42.0 87.7 56.0 Q73.2 84.0 58.7 82.0Z" class="leaf" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M60.8 57.0 Q47.3 17.0 33.8 31.0 Q47.3 59.0 60.8 57.0Z" class="leaf" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><circle cx="60" cy="14" r="6" class="bud" stroke="currentColor" stroke-width="1.6"/></svg></figure>
+<div class="txt">
+<p class="grp">ΤΝ και έγγραφα</p>
 <h2>Scrubline</h2>
-<ul class="tags"><li>デスクトップ</li><li>Android</li></ul>
-<p class="sum">PDF、Word、スキャン、画像から機密の語句を本当に削除します。すべてお使いの端末の中で完結します。</p>
-<h3>困りごと</h3><p>黒い四角で文字を隠しても削除したことにはなりません。言葉はファイルの中に残っています。何が一緒に渡るのか分からないままでは、書類を安全にAIへ渡せません。</p>
-<h3>作った理由</h3><p>自分の書類も他人の書類も、データが一切一緒に渡らないと確信したうえでAIに渡したかったのです。Scrublineでは、黒塗りした文字は隠されるのではなく、ファイルから取り除かれます。</p>
-<p class="links"><a class="btn" href="https://github.com/Bagareal/Scrubline">ソース ↗</a></p>
-</article><article class="card c2" id="viewer-3d">
-<span class="n" aria-hidden="true">02</span>
-<p class="grp">3Dと画像</p>
+<ul class="tags"><li>Υπολογιστής</li><li>Android</li></ul>
+<p class="sum">Αφαιρεί πραγματικά τις ευαίσθητες λέξεις από PDF, αρχεία Word, σαρώσεις και εικόνες. Όλα μένουν στη συσκευή σας.</p>
+<div class="cols"><section><h3>Το πρόβλημα</h3><p>Το μαύρο ορθογώνιο πάνω στο κείμενο δεν το διαγράφει: οι λέξεις παραμένουν μέσα στο αρχείο. Και δεν μπορείτε να δώσετε με ασφάλεια έγγραφα σε μια ΤΝ αν δεν ξέρετε τι ταξιδεύει μαζί τους.</p></section>
+<section><h3>Γιατί το έφτιαξα</h3><p>Ήθελα να δίνω τα έγγραφά μου, και των άλλων, σε μια ΤΝ και να είμαι σίγουρος ότι κανένα προσωπικό δεδομένο δεν φεύγει μαζί τους. Στο Scrubline το κείμενο που κρύβεται αφαιρείται από το αρχείο, δεν καλύπτεται απλώς.</p></section></div>
+<p class="links"><a class="btn" href="https://github.com/Bagareal/Scrubline">Πηγαίος κώδικας ↗</a></p>
+</div>
+</article><article class="plate p2" id="viewer-3d">
+<figure class="fig"><span class="n">02</span><svg viewBox="0 0 120 160" aria-hidden="true" focusable="false"><path d="M60 150 C58 110 66 70 60 18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><path d="M62.3 132.0 Q44.3 98.0 26.3 112.0 Q44.3 134.0 62.3 132.0Z" class="leaf" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M58.1 112.0 Q75.1 78.0 92.1 92.0 Q75.1 114.0 58.1 112.0Z" class="leaf" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M61.5 92.0 Q45.5 58.0 29.5 72.0 Q45.5 94.0 61.5 92.0Z" class="leaf" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M58.9 72.0 Q73.9 38.0 88.9 52.0 Q73.9 74.0 58.9 72.0Z" class="leaf" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M60.7 52.0 Q46.7 18.0 32.7 32.0 Q46.7 54.0 60.7 52.0Z" class="leaf" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><circle cx="60" cy="14" r="7" class="bud" stroke="currentColor" stroke-width="1.6"/></svg></figure>
+<div class="txt">
+<p class="grp">3D και εικόνες</p>
 <h2>Viewer-3D</h2>
-<ul class="tags"><li>Web</li></ul>
-<p class="sum">AIの画像・動画の参考資料向けの、ブラウザで動く3Dビューア。STEP、GLB、OBJ、STLを開けます。</p>
-<h3>困りごと</h3><p>一部の企業ではClaude Codeのようなデスクトップ版AIアプリがいまだに禁止されています。そのため、生成AIの参考資料としてBlenderやKeyShotで作る3Dレンダーを、AIに手伝ってもらいながら作ることができません。</p>
-<h3>作った理由</h3><p>Viewer-3Dはブラウザのタブで動くので、インストールは不要です。視点を選び、マスク付きの画像を保存し、カメラの動きやアニメーションを書き出せます。AIは操作できないため手作業が増えますが、リポジトリにあるサーバーを入れればその限りではありません。リスキンの手順は<a href="https://github.com/Bagareal/myskills">私のスキル</a>です。私のリポジトリからコピーするか、自分で書いてください。</p>
-<p class="links"><a class="btn live" href="https://bagareal.github.io/viewer-3D/">試してみる ↗</a><a class="btn" href="https://github.com/Bagareal/viewer-3D">ソース ↗</a></p>
-</article><article class="card c3" id="step2glb">
-<span class="n" aria-hidden="true">03</span>
-<p class="grp">3Dと画像</p>
+<ul class="tags"><li>Ιστός</li></ul>
+<p class="sum">Ένας προβολέας 3D στον περιηγητή για αναφορές εικόνας και βίντεο ΤΝ. Ανοίγει STEP, GLB, OBJ και STL.</p>
+<div class="cols"><section><h3>Το πρόβλημα</h3><p>Σε ορισμένες εταιρείες οι εφαρμογές ΤΝ για υπολογιστή, όπως το Claude Code, εξακολουθούν να απαγορεύονται· έτσι οι τρισδιάστατες απεικονίσεις που φτιάχνετε στο Blender ή στο KeyShot ως αναφορές για παραγωγική ΤΝ δεν μπορούν να γίνουν με μια ΤΝ δίπλα σας.</p></section>
+<section><h3>Γιατί το έφτιαξα</h3><p>Το Viewer-3D τρέχει σε μια καρτέλα του περιηγητή, άρα δεν χρειάζεται εγκατάσταση. Διαλέγετε μια λήψη, αποθηκεύετε εικόνες με μάσκες, εξάγετε κινήσεις κάμερας και animations. Είναι πιο χειροκίνητο, γιατί η ΤΝ δεν μπορεί να το οδηγήσει, εκτός αν εγκαταστήσετε τον διακομιστή που υπάρχει ήδη στο αποθετήριο. Τα βήματα του re-skin είναι <a href="https://github.com/Bagareal/myskills">δικά μου skills</a>: αντιγράψτε τα από το αποθετήριό μου ή γράψτε τα δικά σας.</p></section></div>
+<p class="links"><a class="btn live" href="https://bagareal.github.io/viewer-3D/">Δοκιμή ↗</a><a class="btn" href="https://github.com/Bagareal/viewer-3D">Πηγαίος κώδικας ↗</a></p>
+</div>
+</article><article class="plate p3" id="step2glb">
+<figure class="fig"><span class="n">03</span><svg viewBox="0 0 120 160" aria-hidden="true" focusable="false"><path d="M60 150 C58 110 66 70 60 18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><path d="M57.7 132.0 Q72.7 92.0 87.7 106.0 Q72.7 134.0 57.7 132.0Z" class="leaf" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M61.9 115.3 Q47.9 75.3 33.9 89.3 Q47.9 117.3 61.9 115.3Z" class="leaf" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M58.4 98.7 Q71.4 58.7 84.4 72.7 Q71.4 100.7 58.4 98.7Z" class="leaf" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M61.3 82.0 Q49.3 42.0 37.3 56.0 Q49.3 84.0 61.3 82.0Z" class="leaf" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M59.1 65.3 Q70.1 25.3 81.1 39.3 Q70.1 67.3 59.1 65.3Z" class="leaf" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M60.6 48.7 Q50.6 8.7 40.6 22.7 Q50.6 50.7 60.6 48.7Z" class="leaf" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><circle cx="60" cy="14" r="5" class="bud" stroke="currentColor" stroke-width="1.6"/></svg></figure>
+<div class="txt">
+<p class="grp">3D και εικόνες</p>
 <h2>STEP2GLB</h2>
-<ul class="tags"><li>デスクトップ</li><li>Viewer-3Dの補助ツール</li></ul>
-<p class="sum">大きなCADファイル向けの、STEPからGLBへのポータブル変換ツール。インストールも管理者権限も不要です。</p>
-<h3>困りごと</h3><p>ブラウザで動くビューアは、ファイルの大きさに限界があります。およそ100 MBを超えるSTEPファイルは重すぎて開けません。</p>
-<h3>作った理由</h3><p>変換を自前で完結させるためです。STEP2GLBでパーツを分けたまま一度変換すれば、GLBはViewer-3Dで即座に開き、パーツ一覧や分解表示も使えます。</p>
-<p class="links"><a class="btn" href="https://github.com/Bagareal/step2glb">ソース ↗</a></p>
-</article><article class="card c0" id="wall-recolor">
-<span class="n" aria-hidden="true">04</span>
-<p class="grp">3Dと画像</p>
+<ul class="tags"><li>Υπολογιστής</li><li>συνοδευτικό του Viewer-3D</li></ul>
+<p class="sum">Ένας φορητός μετατροπέας από STEP σε GLB για μεγάλα αρχεία CAD. Χωρίς εγκατάσταση, χωρίς δικαιώματα διαχειριστή.</p>
+<div class="cols"><section><h3>Το πρόβλημα</h3><p>Ένας προβολέας που τρέχει στον περιηγητή περιορίζεται από το μέγεθος του αρχείου. Πάνω από περίπου 100 MB, ένα αρχείο STEP είναι πολύ βαρύ γι&#x27; αυτόν.</p></section>
+<section><h3>Γιατί το έφτιαξα</h3><p>Για να μένω ανεξάρτητος στη μετατροπή. Μετατρέπετε μία φορά με το STEP2GLB, κρατώντας τα εξαρτήματα χωριστά, και το GLB ανοίγει αμέσως στο Viewer-3D, με τη λίστα εξαρτημάτων και την εκρηκτική προβολή.</p></section></div>
+<p class="links"><a class="btn" href="https://github.com/Bagareal/step2glb">Πηγαίος κώδικας ↗</a></p>
+</div>
+</article><article class="plate p0" id="wall-recolor">
+<figure class="fig"><span class="n">04</span><svg viewBox="0 0 120 160" aria-hidden="true" focusable="false"><path d="M60 150 C58 110 66 70 60 18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><path d="M62.3 132.0 Q45.8 98.0 29.3 112.0 Q45.8 134.0 62.3 132.0Z" class="leaf" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M58.4 98.7 Q73.9 64.7 89.4 78.7 Q73.9 100.7 58.4 98.7Z" class="leaf" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M60.9 65.3 Q46.4 31.3 31.9 45.3 Q46.4 67.3 60.9 65.3Z" class="leaf" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><circle cx="60" cy="14" r="6" class="bud" stroke="currentColor" stroke-width="1.6"/></svg></figure>
+<div class="txt">
+<p class="grp">3D και εικόνες</p>
 <h2>Wall Recolor</h2>
-<ul class="tags"><li>Web</li></ul>
-<p class="sum">写真の壁の色を、Pantone、16進数、RGBの好きな色に塗り替えます。AIはブラウザの中で動きます。</p>
-<h3>困りごと</h3><p>写真で壁の色を試すには、手作業でマスクを作るか、写真をどこかのサーバーに送るしかありません。</p>
-<h3>作った理由</h3><p>写真もモデルもレンダリングも、すべてお使いのパソコンの中にあります。壁を見つけ、光と影を保ったまま、フル解像度で、またはマスク付きのPSDとして書き出せます。</p>
-<p class="links"><a class="btn live" href="https://bagareal.github.io/Wall-Recolor/">試してみる ↗</a><a class="btn" href="https://github.com/Bagareal/Wall-Recolor">ソース ↗</a></p>
-</article><article class="card c1" id="boinc-monitor-dashboard">
-<span class="n" aria-hidden="true">05</span>
-<p class="grp">ホームラボ</p>
+<ul class="tags"><li>Ιστός</li></ul>
+<p class="sum">Αλλάζει το χρώμα των τοίχων στις φωτογραφίες σας με οποιοδήποτε χρώμα Pantone, hex ή RGB. Η ΤΝ τρέχει στον περιηγητή σας.</p>
+<div class="cols"><section><h3>Το πρόβλημα</h3><p>Για να δοκιμάσετε ένα χρώμα τοίχου σε μια φωτογραφία πρέπει να τον μασκάρετε με το χέρι ή να στείλετε τις φωτογραφίες σας στον διακομιστή κάποιου άλλου.</p></section>
+<section><h3>Γιατί το έφτιαξα</h3><p>Οι φωτογραφίες, τα μοντέλα και η επεξεργασία μένουν στον υπολογιστή σας. Βρίσκει τον τοίχο, κρατά το φως και τις σκιές, και εξάγει σε πλήρη ανάλυση ή ως PSD με μάσκα.</p></section></div>
+<p class="links"><a class="btn live" href="https://bagareal.github.io/Wall-Recolor/">Δοκιμή ↗</a><a class="btn" href="https://github.com/Bagareal/Wall-Recolor">Πηγαίος κώδικας ↗</a></p>
+</div>
+</article><article class="plate p1" id="boinc-monitor-dashboard">
+<figure class="fig"><span class="n">05</span><svg viewBox="0 0 120 160" aria-hidden="true" focusable="false"><path d="M60 150 C58 110 66 70 60 18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><path d="M57.7 132.0 Q75.7 92.0 93.7 106.0 Q75.7 134.0 57.7 132.0Z" class="leaf" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M61.8 107.0 Q44.8 67.0 27.8 81.0 Q44.8 109.0 61.8 107.0Z" class="leaf" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M58.7 82.0 Q74.7 42.0 90.7 56.0 Q74.7 84.0 58.7 82.0Z" class="leaf" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M60.8 57.0 Q45.8 17.0 30.8 31.0 Q45.8 59.0 60.8 57.0Z" class="leaf" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><circle cx="60" cy="14" r="7" class="bud" stroke="currentColor" stroke-width="1.6"/></svg></figure>
+<div class="txt">
+<p class="grp">Homelab</p>
 <h2>BOINC Monitor Dashboard</h2>
-<ul class="tags"><li>セルフホスト</li></ul>
-<p class="sum">BOINCクライアント用のWebダッシュボード。実行中のタスク、ハードウェアの状況、消えない転送履歴を表示します。</p>
-<h3>困りごと</h3><p>単独で動いているBOINCマシンを確認するには、そのたびにBOINC Managerを開いて接続し直す必要があり、BOINC自体も履歴を消してしまいます。</p>
-<h3>作った理由</h3><p>ネットワーク内のどのブラウザからでも開ける常時稼働のページで、履歴は決して消えません。</p>
-<p class="links"><a class="btn" href="https://github.com/Bagareal/BOINC---Monitor-Dashboard">ソース ↗</a></p>
-</article><article class="card c2" id="video-transcript">
-<span class="n" aria-hidden="true">06</span>
-<p class="grp">AIとドキュメント</p>
+<ul class="tags"><li>Αυτοφιλοξενούμενο</li></ul>
+<p class="sum">Ένας πίνακας ελέγχου ιστού για έναν πελάτη BOINC: ζωντανές εργασίες, στατιστικά υλικού και μόνιμο ιστορικό μεταφορών.</p>
+<div class="cols"><section><h3>Το πρόβλημα</h3><p>Για να ελέγξετε ένα μηχάνημα που τρέχει μόνο του το BOINC πρέπει να ανοίγετε το BOINC Manager και να συνδέεστε ξανά κάθε φορά, ενώ το ίδιο το BOINC κλαδεύει το ιστορικό του.</p></section>
+<section><h3>Γιατί το έφτιαξα</h3><p>Μια σελίδα πάντα διαθέσιμη, που ανοίγει από οποιονδήποτε περιηγητή στο δίκτυό σας, με ιστορικό που δεν χάνεται ποτέ.</p></section></div>
+<p class="links"><a class="btn" href="https://github.com/Bagareal/BOINC---Monitor-Dashboard">Πηγαίος κώδικας ↗</a></p>
+</div>
+</article><article class="plate p2" id="video-transcript">
+<figure class="fig"><span class="n">06</span><svg viewBox="0 0 120 160" aria-hidden="true" focusable="false"><path d="M60 150 C58 110 66 70 60 18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><path d="M62.3 132.0 Q47.3 98.0 32.3 112.0 Q47.3 134.0 62.3 132.0Z" class="leaf" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M58.1 112.0 Q72.1 78.0 86.1 92.0 Q72.1 114.0 58.1 112.0Z" class="leaf" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M61.5 92.0 Q48.5 58.0 35.5 72.0 Q48.5 94.0 61.5 92.0Z" class="leaf" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M58.9 72.0 Q70.9 38.0 82.9 52.0 Q70.9 74.0 58.9 72.0Z" class="leaf" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M60.7 52.0 Q49.7 18.0 38.7 32.0 Q49.7 54.0 60.7 52.0Z" class="leaf" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><circle cx="60" cy="14" r="5" class="bud" stroke="currentColor" stroke-width="1.6"/></svg></figure>
+<div class="txt">
+<p class="grp">ΤΝ και έγγραφα</p>
 <h2>Video Transcript</h2>
-<ul class="tags"><li>Android</li><li>デスクトップ</li></ul>
-<p class="sum">YouTube動画から、お気に入りのAIへの文字起こしまで、2タップで届けます。</p>
-<h3>困りごと</h3><p>動画をAIチャットに渡すには、リンクをコピーして別のツールを開き、貼り付けて、文字をコピーし、指示をまた入力する、という手間がかかります。</p>
-<h3>作った理由</h3><p>YouTubeで共有を押してこのアプリを選ぶと、文字起こしが自動で始まります。前置きの文、プレーンテキスト、普段使うスキルの呼び出しを保存でき、Claude、ChatGPT、Gemini、Perplexityにそのまま送れます。サーバーもアカウントも不要です。</p>
-<p class="links"><a class="btn" href="https://github.com/Bagareal/video-transcript">ソース ↗</a></p>
-</article><article class="card c3" id="free-for-real">
-<span class="n" aria-hidden="true">07</span>
-<p class="grp">ホームラボ</p>
+<ul class="tags"><li>Android</li><li>Υπολογιστής</li></ul>
+<p class="sum">Από ένα βίντεο του YouTube στο κείμενό του, στην αγαπημένη σας ΤΝ, με δύο πατήματα.</p>
+<div class="cols"><section><h3>Το πρόβλημα</h3><p>Για να φέρετε ένα βίντεο σε μια συνομιλία με ΤΝ συνήθως αντιγράφετε τον σύνδεσμο, ανοίγετε άλλο εργαλείο, επικολλάτε, αντιγράφετε το κείμενο και ξαναγράφετε τις οδηγίες σας.</p></section>
+<section><h3>Γιατί το έφτιαξα</h3><p>Πατήστε Κοινοποίηση στο YouTube και διαλέξτε την εφαρμογή: η απομαγνητοφώνηση ξεκινά μόνη της. Αποθηκεύστε προθέματα, απλό κείμενο ή την κλήση σε ένα skill που χρησιμοποιείτε, και στείλτε τα πάντα κατευθείαν στο Claude, στο ChatGPT, στο Gemini ή στο Perplexity. Χωρίς διακομιστή, χωρίς λογαριασμό.</p></section></div>
+<p class="links"><a class="btn" href="https://github.com/Bagareal/video-transcript">Πηγαίος κώδικας ↗</a></p>
+</div>
+</article><article class="plate p3" id="free-for-real">
+<figure class="fig"><span class="n">07</span><svg viewBox="0 0 120 160" aria-hidden="true" focusable="false"><path d="M60 150 C58 110 66 70 60 18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><path d="M57.7 132.0 Q74.2 92.0 90.7 106.0 Q74.2 134.0 57.7 132.0Z" class="leaf" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M61.9 115.3 Q46.4 75.3 30.9 89.3 Q46.4 117.3 61.9 115.3Z" class="leaf" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M58.4 98.7 Q72.9 58.7 87.4 72.7 Q72.9 100.7 58.4 98.7Z" class="leaf" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M61.3 82.0 Q47.8 42.0 34.3 56.0 Q47.8 84.0 61.3 82.0Z" class="leaf" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M59.1 65.3 Q71.6 25.3 84.1 39.3 Q71.6 67.3 59.1 65.3Z" class="leaf" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M60.6 48.7 Q49.1 8.7 37.6 22.7 Q49.1 50.7 60.6 48.7Z" class="leaf" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><circle cx="60" cy="14" r="6" class="bud" stroke="currentColor" stroke-width="1.6"/></svg></figure>
+<div class="txt">
+<p class="grp">Homelab</p>
 <h2>Free For Real</h2>
-<ul class="tags"><li>Web</li></ul>
-<p class="sum">ブラウザで遊べる無料ゲームのコレクション。広告も課金も追跡もありません。</p>
-<h3>困りごと</h3><p>無料ゲームは、たいてい広告やアプリ内課金に包まれています。</p>
-<h3>作った理由</h3><p>リンクを開いて遊ぶだけ。アカウントは任意で、ニックネームだけ、メールアドレスは不要です。一度読み込めば、ゲームはオフラインでも動きます。</p>
-<p class="links"><a class="btn live" href="http://freeforreal.app/">試してみる ↗</a><a class="btn" href="https://github.com/Bagareal/games">ソース ↗</a></p>
-</article><article class="card c0" id="dreame-simple-app">
-<span class="n" aria-hidden="true">08</span>
-<p class="grp">ホームラボ</p>
+<ul class="tags"><li>Ιστός</li></ul>
+<p class="sum">Μια συλλογή δωρεάν παιχνιδιών για τον περιηγητή. Χωρίς διαφημίσεις, χωρίς πληρωμές, χωρίς παρακολούθηση.</p>
+<div class="cols"><section><h3>Το πρόβλημα</h3><p>Τα δωρεάν παιχνίδια συνήθως έρχονται τυλιγμένα σε διαφημίσεις και αγορές μέσα στην εφαρμογή.</p></section>
+<section><h3>Γιατί το έφτιαξα</h3><p>Ανοίγετε έναν σύνδεσμο και παίζετε. Ο λογαριασμός είναι προαιρετικός, μόνο με ένα παρατσούκλι και χωρίς email, και μόλις φορτωθούν τα παιχνίδια δουλεύουν χωρίς σύνδεση.</p></section></div>
+<p class="links"><a class="btn live" href="http://freeforreal.app/">Δοκιμή ↗</a><a class="btn" href="https://github.com/Bagareal/games">Πηγαίος κώδικας ↗</a></p>
+</div>
+</article><article class="plate p0" id="dreame-simple-app">
+<figure class="fig"><span class="n">08</span><svg viewBox="0 0 120 160" aria-hidden="true" focusable="false"><path d="M60 150 C58 110 66 70 60 18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><path d="M62.3 132.0 Q44.3 98.0 26.3 112.0 Q44.3 134.0 62.3 132.0Z" class="leaf" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M58.4 98.7 Q75.4 64.7 92.4 78.7 Q75.4 100.7 58.4 98.7Z" class="leaf" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M60.9 65.3 Q44.9 31.3 28.9 45.3 Q44.9 67.3 60.9 65.3Z" class="leaf" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><circle cx="60" cy="14" r="7" class="bud" stroke="currentColor" stroke-width="1.6"/></svg></figure>
+<div class="txt">
+<p class="grp">Homelab</p>
 <h2>Dreame Simple App</h2>
 <ul class="tags"><li>Android</li></ul>
-<p class="sum">Dreameのロボット掃除機向けのシンプルなアプリ。大きなボタン、やさしい言葉、あなたのショートカットだけ。</p>
-<h3>困りごと</h3><p>元のアプリは多機能すぎて、「寝室を掃除して」と言いたいだけの人は、マップやスケジュールや設定の中で迷子になります。うっかりタップして、元に戻しにくい変更をしてしまうこともあります。</p>
-<h3>作った理由</h3><p>毎日必要なことだけをします。保存したショートカットを一覧にし、はっきりした「よろしいですか？」の確認のあとに開始し、ロボットを一時停止したり充電台へ戻したりできます。同じアカウントを使うので、元のアプリもそのまま使えます。</p>
-<p class="links"><a class="btn" href="https://github.com/Bagareal/dreame-simple-app">ソース ↗</a></p>
-</article><article class="card c1" id="asclepio">
-<span class="n" aria-hidden="true">09</span>
-<p class="grp">ホームラボ</p>
+<p class="sum">Μια πιο απλή εφαρμογή για τις ρομποτικές σκούπες Dreame: μεγάλα κουμπιά, απλά λόγια, μόνο οι συντομεύσεις σας.</p>
+<div class="cols"><section><h3>Το πρόβλημα</h3><p>Η αρχική εφαρμογή κάνει τόσα πολλά που όποιος θέλει απλώς να πει «σκούπισε τα υπνοδωμάτια» χάνεται ανάμεσα σε χάρτες, προγράμματα και ρυθμίσεις, και ένα λάθος πάτημα μπορεί να αλλάξει κάτι δύσκολο να αναιρεθεί.</p></section>
+<section><h3>Γιατί το έφτιαξα</h3><p>Κάνει μόνο ό,τι χρειάζεται καθημερινά: εμφανίζει τις αποθηκευμένες συντομεύσεις σας, ξεκινά μία μετά από ένα καθαρό «είστε σίγουροι;», και κάνει παύση ή στέλνει το ρομπότ πίσω στη βάση. Χρησιμοποιεί τον ίδιο λογαριασμό, οπότε η αρχική εφαρμογή συνεχίζει να δουλεύει.</p></section></div>
+<p class="links"><a class="btn" href="https://github.com/Bagareal/dreame-simple-app">Πηγαίος κώδικας ↗</a></p>
+</div>
+</article><article class="plate p1" id="asclepio">
+<figure class="fig"><span class="n">09</span><svg viewBox="0 0 120 160" aria-hidden="true" focusable="false"><path d="M60 150 C58 110 66 70 60 18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><path d="M57.7 132.0 Q72.7 92.0 87.7 106.0 Q72.7 134.0 57.7 132.0Z" class="leaf" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M61.8 107.0 Q47.8 67.0 33.8 81.0 Q47.8 109.0 61.8 107.0Z" class="leaf" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M58.7 82.0 Q71.7 42.0 84.7 56.0 Q71.7 84.0 58.7 82.0Z" class="leaf" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M60.8 57.0 Q48.8 17.0 36.8 31.0 Q48.8 59.0 60.8 57.0Z" class="leaf" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><circle cx="60" cy="14" r="5" class="bud" stroke="currentColor" stroke-width="1.6"/></svg></figure>
+<div class="txt">
+<p class="grp">Homelab</p>
 <h2>Asclepio</h2>
-<ul class="tags"><li>ホームラボ</li><li>ESP32</li></ul>
-<p class="sum">停電から復旧したとき、ホームラボのサーバーを再び起こします。</p>
-<h3>困りごと</h3><p>UPSにつながったサーバーは電源が落ちたことに気づかないので、「AC電源喪失時の復帰」が働かず、シャットダウンのあとも停止したままになります。</p>
-<h3>作った理由</h3><p>UPSではなく普通の壁のコンセントにつないだ小さなESP32は、停電中に本当に電力を失います。電力が戻ると起動してサーバーを起こします。NUTも、停止しているかもしれないほかのマシンも必要ありません。</p>
-<p class="links"><a class="btn" href="https://github.com/Bagareal/Asclepio">ソース ↗</a></p>
-</article><article class="card c2" id="homie">
-<span class="n" aria-hidden="true">10</span>
-<p class="grp">ホームラボ</p>
+<ul class="tags"><li>Homelab</li><li>ESP32</li></ul>
+<p class="sum">Ξυπνά ξανά τους διακομιστές του homelab σας όταν επιστρέψει το ρεύμα μετά από μια διακοπή.</p>
+<div class="cols"><section><h3>Το πρόβλημα</h3><p>Οι διακομιστές πίσω από UPS δεν βλέπουν ποτέ το ρεύμα να φεύγει, οπότε το «επαναφορά με την επιστροφή του ρεύματος» δεν ενεργοποιείται ποτέ και παραμένουν κλειστοί μετά από έναν τερματισμό.</p></section>
+<section><h3>Γιατί το έφτιαξα</h3><p>Ένα μικρό ESP32 σε μια κανονική πρίζα, όχι στο UPS, χάνει πραγματικά το ρεύμα κατά τη διακοπή. Όταν επιστρέψει το δίκτυο, ξεκινά και ξυπνά τους διακομιστές, χωρίς τη βοήθεια του NUT ή οποιουδήποτε μηχανήματος που ίσως είναι κλειστό.</p></section></div>
+<p class="links"><a class="btn" href="https://github.com/Bagareal/Asclepio">Πηγαίος κώδικας ↗</a></p>
+</div>
+</article><article class="plate p2" id="homie">
+<figure class="fig"><span class="n">10</span><svg viewBox="0 0 120 160" aria-hidden="true" focusable="false"><path d="M60 150 C58 110 66 70 60 18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><path d="M62.3 132.0 Q45.8 98.0 29.3 112.0 Q45.8 134.0 62.3 132.0Z" class="leaf" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M58.1 112.0 Q73.6 78.0 89.1 92.0 Q73.6 114.0 58.1 112.0Z" class="leaf" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M61.5 92.0 Q47.0 58.0 32.5 72.0 Q47.0 94.0 61.5 92.0Z" class="leaf" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M58.9 72.0 Q72.4 38.0 85.9 52.0 Q72.4 74.0 58.9 72.0Z" class="leaf" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M60.7 52.0 Q48.2 18.0 35.7 32.0 Q48.2 54.0 60.7 52.0Z" class="leaf" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><circle cx="60" cy="14" r="6" class="bud" stroke="currentColor" stroke-width="1.6"/></svg></figure>
+<div class="txt">
+<p class="grp">Homelab</p>
 <h2>Homie</h2>
-<ul class="tags"><li>セルフホスト</li></ul>
-<p class="sum">すべてのサービスを一か所にまとめるホームラボのダッシュボード。</p>
-<h3>困りごと</h3><p>サービスがポートやタブに散らばっていて、何か変えようとすると設定ファイルを編集させられるダッシュボードばかりです。</p>
-<h3>作った理由</h3><p>サービスやグループの追加、編集、並べ替えを、すべてWebインターフェースのドラッグ操作でできます。Proxmoxにはコマンド1つでインストールでき、ログインもあります。</p>
-<p class="links"><a class="btn" href="https://github.com/Bagareal/homie">ソース ↗</a></p>
-</article><article class="card c3" id="contact-email-finder">
-<span class="n" aria-hidden="true">11</span>
-<p class="grp">AIとドキュメント</p>
+<ul class="tags"><li>Αυτοφιλοξενούμενο</li></ul>
+<p class="sum">Ένας πίνακας ελέγχου για το homelab με όλες τις υπηρεσίες σας σε ένα μέρος.</p>
+<div class="cols"><section><h3>Το πρόβλημα</h3><p>Υπηρεσίες σκορπισμένες σε θύρες και καρτέλες, και πίνακες που θέλουν να επεξεργαστείτε αρχεία ρυθμίσεων για να αλλάξετε οτιδήποτε.</p></section>
+<section><h3>Γιατί το έφτιαξα</h3><p>Προσθέτετε, επεξεργάζεστε και αναδιατάσσετε υπηρεσίες και ομάδες σύροντας, όλα από τη διεπαφή ιστού. Εγκαθίσταται στο Proxmox με μία εντολή και έχει σύνδεση χρήστη.</p></section></div>
+<p class="links"><a class="btn" href="https://github.com/Bagareal/homie">Πηγαίος κώδικας ↗</a></p>
+</div>
+</article><article class="plate p3" id="contact-email-finder">
+<figure class="fig"><span class="n">11</span><svg viewBox="0 0 120 160" aria-hidden="true" focusable="false"><path d="M60 150 C58 110 66 70 60 18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><path d="M57.7 132.0 Q75.7 92.0 93.7 106.0 Q75.7 134.0 57.7 132.0Z" class="leaf" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M61.9 115.3 Q44.9 75.3 27.9 89.3 Q44.9 117.3 61.9 115.3Z" class="leaf" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M58.4 98.7 Q74.4 58.7 90.4 72.7 Q74.4 100.7 58.4 98.7Z" class="leaf" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M61.3 82.0 Q46.3 42.0 31.3 56.0 Q46.3 84.0 61.3 82.0Z" class="leaf" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M59.1 65.3 Q73.1 25.3 87.1 39.3 Q73.1 67.3 59.1 65.3Z" class="leaf" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M60.6 48.7 Q47.6 8.7 34.6 22.7 Q47.6 50.7 60.6 48.7Z" class="leaf" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><circle cx="60" cy="14" r="7" class="bud" stroke="currentColor" stroke-width="1.6"/></svg></figure>
+<div class="txt">
+<p class="grp">ΤΝ και έγγραφα</p>
 <h2>Contact Email Finder</h2>
-<ul class="tags"><li>ブックマークレット</li></ul>
-<p class="sum">隠れていたり見つけにくかったりするウェブサイトの公開連絡先メールアドレスを探します。</p>
-<h3>困りごと</h3><p>会社に連絡したいのに、サイトにメールアドレスが見当たらず、問い合わせフォームはどこにも届かず、「お問い合わせ」のリンクは3クリック先に埋もれています。</p>
-<h3>作った理由</h3><p>サイト全体をクロールするのではなく、問い合わせや法的情報のページ、フッター、サイトマップなど、狙いを絞った少数の場所を調べます。何分ものクリックを節約できます。</p>
-<p class="links"><a class="btn" href="https://github.com/Bagareal/Contact-Email-Finder-targeted---Bookemarklet">ソース ↗</a></p>
-</article><article class="card c0" id="myl7pro">
-<span class="n" aria-hidden="true">12</span>
-<p class="grp">ホームラボ</p>
+<ul class="tags"><li>Bookmarklet</li></ul>
+<p class="sum">Βρίσκει το δημόσιο email επικοινωνίας ενός ιστότοπου όταν είναι κρυμμένο ή δύσκολο να εντοπιστεί.</p>
+<div class="cols"><section><h3>Το πρόβλημα</h3><p>Πρέπει να επικοινωνήσετε με μια εταιρεία, αλλά ο ιστότοπος δεν έχει ορατό email, έχει μια φόρμα επικοινωνίας που δεν πάει πουθενά και έναν σύνδεσμο «Επικοινωνία» θαμμένο τρία κλικ πιο βαθιά.</p></section>
+<section><h3>Γιατί το έφτιαξα</h3><p>Ελέγχει ένα μικρό, στοχευμένο σύνολο σημείων, όπως οι σελίδες επικοινωνίας και νομικών πληροφοριών, το υποσέλιδο και ο χάρτης ιστότοπου, αντί να σαρώνει ολόκληρο τον ιστότοπο. Γλιτώνετε μερικά λεπτά κλικ.</p></section></div>
+<p class="links"><a class="btn" href="https://github.com/Bagareal/Contact-Email-Finder-targeted---Bookemarklet">Πηγαίος κώδικας ↗</a></p>
+</div>
+</article><article class="plate p0" id="myl7pro">
+<figure class="fig"><span class="n">12</span><svg viewBox="0 0 120 160" aria-hidden="true" focusable="false"><path d="M60 150 C58 110 66 70 60 18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><path d="M62.3 132.0 Q47.3 98.0 32.3 112.0 Q47.3 134.0 62.3 132.0Z" class="leaf" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M58.4 98.7 Q72.4 64.7 86.4 78.7 Q72.4 100.7 58.4 98.7Z" class="leaf" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M60.9 65.3 Q47.9 31.3 34.9 45.3 Q47.9 67.3 60.9 65.3Z" class="leaf" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><circle cx="60" cy="14" r="5" class="bud" stroke="currentColor" stroke-width="1.6"/></svg></figure>
+<div class="txt">
+<p class="grp">Homelab</p>
 <h2>myL7PRO</h2>
-<ul class="tags"><li>デスクトップ</li></ul>
-<p class="sum">MCHOSE L7 Proマウス用の、オープンでオフラインのアプリ。プログラムごとにプロファイルを持てます。</p>
-<h3>困りごと</h3><p>マウスを毎日使うには、公式のWebドライバーが必要です。</p>
-<h3>作った理由</h3><p>プロファイル、DPI、パフォーマンス、キーを扱うデスクトップアプリで、前面にあるプログラムに応じてプロファイルを自動で切り替えます。ネットワークアクセスはありません。</p>
-<p class="links"><a class="btn" href="https://github.com/Bagareal/myL7PRO">ソース ↗</a></p>
-</article><article class="card c1" id="air-eq">
-<span class="n" aria-hidden="true">13</span>
-<p class="grp">オーディオ</p>
+<ul class="tags"><li>Υπολογιστής</li></ul>
+<p class="sum">Μια ανοιχτή εφαρμογή χωρίς σύνδεση για το ποντίκι MCHOSE L7 Pro, με προφίλ για κάθε πρόγραμμα.</p>
+<div class="cols"><section><h3>Το πρόβλημα</h3><p>Η καθημερινή χρήση του ποντικιού εξαρτάται από το επίσημο πρόγραμμα οδήγησης στον ιστό.</p></section>
+<section><h3>Γιατί το έφτιαξα</h3><p>Μια εφαρμογή για υπολογιστή που διαχειρίζεται προφίλ, DPI, επιδόσεις και πλήκτρα, και αλλάζει μόνη της το προφίλ ανάλογα με το πρόγραμμα που βρίσκεται μπροστά. Χωρίς πρόσβαση στο δίκτυο.</p></section></div>
+<p class="links"><a class="btn" href="https://github.com/Bagareal/myL7PRO">Πηγαίος κώδικας ↗</a></p>
+</div>
+</article><article class="plate p1" id="air-eq">
+<figure class="fig"><span class="n">13</span><svg viewBox="0 0 120 160" aria-hidden="true" focusable="false"><path d="M60 150 C58 110 66 70 60 18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><path d="M57.7 132.0 Q74.2 92.0 90.7 106.0 Q74.2 134.0 57.7 132.0Z" class="leaf" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M61.8 107.0 Q46.3 67.0 30.8 81.0 Q46.3 109.0 61.8 107.0Z" class="leaf" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M58.7 82.0 Q73.2 42.0 87.7 56.0 Q73.2 84.0 58.7 82.0Z" class="leaf" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M60.8 57.0 Q47.3 17.0 33.8 31.0 Q47.3 59.0 60.8 57.0Z" class="leaf" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><circle cx="60" cy="14" r="6" class="bud" stroke="currentColor" stroke-width="1.6"/></svg></figure>
+<div class="txt">
+<p class="grp">Ήχος</p>
 <h2>Air EQ</h2>
 <ul class="tags"><li>macOS</li><li>Windows</li><li>Linux</li><li>AU, VST3</li></ul>
-<p class="sum">ダイナミックEQ、Mid/Side、スペクトラムアナライザー、高域のエア・サチュレーションを備えた6バンドのパラメトリックEQプラグイン。</p>
-<h3>困りごと</h3><p>ダイナミックバンドとアナログ風の空気感を備えた良いEQは、たいてい有料のプラグインで、見た目も使い勝手も思い通りとは限りません。</p>
-<h3>作った理由</h3><p>Logic Pro用に、ノブ、ダークなレイアウト、ダイナミックバンド、高域用サチュレーターを備えた自分だけのEQが欲しかったのです。通常のインストーラーで導入でき、プリセットも保持され、AUまたはVST3を読み込めるDAWならどれでも動きます。</p>
-<p class="links"><a class="btn" href="https://github.com/Bagareal/Air-EQ">ソース ↗</a></p>
+<p class="sum">Ένα πρόσθετο παραμετρικού EQ 6 ζωνών με δυναμικό EQ, Mid/Side, αναλυτή φάσματος και κορεσμό «αέρα» στις υψηλές συχνότητες.</p>
+<div class="cols"><section><h3>Το πρόβλημα</h3><p>Ένα καλό EQ με δυναμικές ζώνες και μια πινελιά αναλογικού «αέρα» συνήθως σημαίνει πρόσθετο επί πληρωμή, και μάλιστα τέτοιο που δεν μοιάζει ούτε λειτουργεί όπως θέλετε.</p></section>
+<section><h3>Γιατί το έφτιαξα</h3><p>Ήθελα το δικό μου EQ για το Logic Pro, με περιστροφικά κουμπιά, σκούρα διάταξη, δυναμικές ζώνες και έναν κορεστή για τα πρίμα. Εγκαθίσταται με κανονικό πρόγραμμα εγκατάστασης, κρατά τα presets σας και δουλεύει σε κάθε DAW που φορτώνει AU ή VST3.</p></section></div>
+<p class="links"><a class="btn" href="https://github.com/Bagareal/Air-EQ">Πηγαίος κώδικας ↗</a></p>
+</div>
 </article>
 </section>
+</div>
 </main>
 
 </body>
