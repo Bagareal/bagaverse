@@ -16,9 +16,9 @@ slug = lambda n: re.sub(r"[^a-z0-9]+", "-", n.lower()).strip("-")
 UI = {
     "tools": "tools", "about": "about", "github": "github",
     "theme": "theme", "language": "language",
-    "universe": "Field guide",
+    "universe": "Reel one",
     "headline": "Small tools for\nreal problems.",
-    "hint": "{n} specimens, catalogued by hand",
+    "hint": "{n} tools, one frame each. Scroll sideways.",
     "index": "index", "zoom_out": "Zoom out", "zoom_in": "Zoom in", "fit": "fit", "minimap": "Minimap", "close": "Close",
     "problem": "The problem", "why": "Why I made it", "try": "Try it", "source": "Source",
     "desc_index": "Open-source tools for real problems: documents, 3D, homelabs and more.",
@@ -60,7 +60,7 @@ def page(title, desc, body, cls="", extra_head="", scripts=""):
 <meta name="description" content="{e(desc)}">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400;0,500;0,700;0,800;1,400;1,700&family=Alegreya+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fira+Sans+Extra+Condensed:wght@600;800;900&family=Manrope:wght@400;500;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 {extra_head}
 </head>
@@ -81,26 +81,12 @@ def nav(active):
     s = "".join(f'<a href="{h}"{" class=on" if active == k else ""}>{e(l)}</a>' for h, l, k in items)
     return s + f'<a href="{GH}">{e(UI["github"])} ↗</a>'
 
-def sprig(i):
-    """Original botanical sprig, generated from the index (own drawing)."""
-    n = 3 + i % 4
-    out = ['<path d="M60 150 C58 110 66 70 60 18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>']
-    for k in range(n):
-        y = 132 - k * (100 / n)
-        side = 1 if (k + i) % 2 else -1
-        x0 = 60 + (-(y - 18) * 0.02) * side
-        L = 30 - k * 2 + (i % 3) * 3
-        x1 = x0 + side * L; ym = y - 20 - (i % 2) * 6
-        out.append(f'<path d="M{x0:.1f} {y:.1f} Q{(x0+x1)/2:.1f} {ym-14:.1f} {x1:.1f} {ym:.1f} Q{(x0+x1)/2:.1f} {y+2:.1f} {x0:.1f} {y:.1f}Z" class="leaf" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>')
-    out.append(f'<circle cx="60" cy="14" r="{5 + i % 3}" class="bud" stroke="currentColor" stroke-width="1.6"/>')
-    return '<svg viewBox="0 0 120 160" aria-hidden="true" focusable="false">' + "".join(out) + '</svg>'
-
 def row(i, t):
     tags = "".join(f"<li>{e(x.strip())}</li>" for x in t["platform"].split("·"))
     live = f'<a class="btn live" href="{t["live"]}">{e(UI["try"])} ↗</a>' if t.get("live") else ""
-    return f"""<article class="plate p{i % 4}" id="{t["slug"]}">
-<figure class="fig"><span class="n">{i:02d}</span>{sprig(i)}</figure>
-<div class="txt">
+    return f"""<article class="slide s{i % 4}" id="{t["slug"]}">
+<div class="n" aria-hidden="true">{i:02d}</div>
+<div class="body">
 <p class="grp">{e(t["group"])}</p>
 <h2>{e(t["name"])}</h2>
 <ul class="tags">{tags}</ul>
@@ -115,22 +101,19 @@ tools = data["tools"]
 groups = []
 for t in tools:
     if t["group"] not in groups: groups.append(t["group"])
-index_body = f"""<main>
-<section class="hero"><div class="wrap">
-<p class="stamp">{e(UI["universe"])}</p>
+index_body = f"""<main class="reel" id="reel" tabindex="0" aria-label="{e(UI["tools"])}">
+<section class="slide intro"><div class="body">
+<p class="grp">{e(UI["universe"])}</p>
 <h1>{br(UI["headline"])}</h1>
-<p class="count">{e(UI["hint"].format(n=len(tools)))}</p>
+<p class="sum">{e(UI["hint"].format(n=len(tools)))}</p>
+<p class="arrow" aria-hidden="true">→</p>
 </div></section>
-<div class="layout wrap">
-<nav class="toc" aria-label="{e(UI["tools"])}"><ol>{''.join(f'<li><a href="#{t["slug"]}">{e(t["name"])}</a></li>' for t in tools)}</ol></nav>
-<section class="plates">
 {''.join(row(i+1, t) for i, t in enumerate(tools))}
-</section>
-</div>
-</main>"""
+</main>
+<nav class="strip" aria-label="{e(UI["tools"])}">{''.join(f'<a href="#{t["slug"]}" title="{e(t["name"])}">{i+1:02d}</a>' for i, t in enumerate(tools))}</nav>"""
 
 about_body = f"""<main class="about"><div class="wrap narrow sheet">
-<p class="stamp">{e(UI["about"])}</p>
+<p class="grp">{e(UI["about"])}</p>
 <h1>{e(UI["about_h1"])}</h1>
 <p class="lead">{e(UI["about_lead"])}</p>
 <h2>{e(UI["about_why_h"])}</h2>
@@ -142,6 +125,6 @@ about_body = f"""<main class="about"><div class="wrap narrow sheet">
 <p><a class="btn" href="index.html">{e(UI["about_btn"])}</a></p>
 </div></main>"""
 
-(here / "index.html").write_text(page("Bagaverse", UI["desc_index"], index_body, "home").replace("{NAV}", nav("i")))
+(here / "index.html").write_text(page("Bagaverse", UI["desc_index"], index_body, "home", scripts='<script src="app.js"></script>').replace("{NAV}", nav("i")))
 (here / "about.html").write_text(page(f'{e(UI["title_about"])} · Bagaverse', UI["desc_about"], about_body, "aboutpage").replace("{NAV}", nav("a")))
 print("built", len(tools), "tools,", lang)

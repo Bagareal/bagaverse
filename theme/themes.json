@@ -1,15 +1,16 @@
 {
   "themes": [
     {
-      "id": "moss-atlas",
-      "name": "Moss Atlas",
+      "id": "cobalt-reel",
+      "name": "Cobalt Reel",
       "date": "2026-12-19",
-      "screenshot": "moss-atlas.png",
+      "screenshot": "cobalt-reel.png",
       "fonts": [
-        "Alegreya",
-        "Alegreya Sans"
+        "Fira Sans Extra Condensed",
+        "Manrope",
+        "JetBrains Mono"
       ],
-      "style": "A hand-catalogued botanical field guide: cream paper, moss green and rust, one pressed sprig drawn in code for every tool.",
+      "style": "A horizontal reel of full-height colour frames, one giant poster per tool, scrolled sideways.",
       "current": true,
       "lang": "el",
       "language": "Greek",
