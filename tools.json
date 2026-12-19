@@ -132,6 +132,16 @@
       "repo": "https://github.com/Bagareal/Air-EQ",
       "group": "Audio",
       "glyph": "Ae"
+    },
+    {
+      "name": "Audio Plugins",
+      "platform": "macOS · Windows · Linux · AU, VST3",
+      "summary": "All my audio plugins in one repo, with one installer where you choose which to install. Today: Air EQ, a 6-band dynamic EQ, and goldRack, a vocal channel strip.",
+      "problem": "Plugins from different places mean separate downloads, separate installers and separate updates, and no single place to see what you have.",
+      "why": "I wanted my plugins together: one installer where you tick the ones you want, one release page, and each plugin telling you when its own update is out. New plugins drop into the same repo and the installer picks them up.",
+      "repo": "https://github.com/Bagareal/Plugins-audio",
+      "group": "Audio",
+      "glyph": "Ap"
     }
   ]
 }
