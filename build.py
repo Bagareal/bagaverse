@@ -14,13 +14,18 @@ slug = lambda n: re.sub(r"[^a-z0-9]+", "-", n.lower()).strip("-")
 # English is the source language. A translation lives in i18n/<lang>.json:
 # {"ui": {...same keys as UI...}, "groups": {"English group": "translated"}, "tools": {"<slug>": {"summary","problem","why","platform"}}}
 UI = {
-    "tools": "tools", "about": "about", "github": "github",
+    "tools": "chats", "about": "about", "github": "github",
     "theme": "theme", "language": "language",
-    "universe": "Reel one",
+    "universe": "Say hi",
     "headline": "Small tools for\nreal problems.",
-    "hint": "{n} tools, one frame each. Scroll sideways.",
-    "index": "index", "zoom_out": "Zoom out", "zoom_in": "Zoom in", "fit": "fit", "minimap": "Minimap", "close": "Close",
+    "hint": "{n} tools, and every one of them answers messages. Pick a chat.",
+    "inbox": "Chats", "online": "online", "typing": "typing",
+    "back": "Back", "prev": "Previous", "next": "Next", "all": "All chats", "today": "Today",
     "problem": "The problem", "why": "Why I made it", "try": "Try it", "source": "Source",
+    "q_problem": "What problem does it solve?", "q_why": "Why did you make it?", "q_links": "Where can I get it?",
+    "greeting": "Hi! I'm Bagaverse. These are my tools. Each one has its own chat, ask away.",
+    "skip": "Show everything",
+    "profile_status": "Small tools for real problems",
     "desc_index": "Open-source tools for real problems: documents, 3D, homelabs and more.",
     "desc_about": "What Bagaverse is and why these tools exist.",
     "title_about": "About",
@@ -50,7 +55,9 @@ lang_label = cur.get("language_label") or cur.get("language") or "English"
 html_attrs = f'lang="{e(lang)}"' + (' dir="rtl"' if cur.get("dir") == "rtl" else "")
 bar = f'<div class="tbar"><span><i>{e(UI["theme"])}</i> {e(cur["name"])}</span><span><i>{e(UI["language"])}</i> {e(lang_label)}</span></div>'
 
-def page(title, desc, body, cls="", extra_head="", scripts=""):
+FONTS = "https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&family=Hind:wght@400;500;600&family=DM+Mono:wght@500&display=swap"
+
+def page(title, desc, body, cls="", scripts=""):
     return f"""<!doctype html>
 <html {html_attrs}>
 <head>
@@ -60,71 +67,108 @@ def page(title, desc, body, cls="", extra_head="", scripts=""):
 <meta name="description" content="{e(desc)}">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fira+Sans+Extra+Condensed:wght@600;800;900&family=Manrope:wght@400;500;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link href="{FONTS}" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
-{extra_head}
 </head>
 <body class="{cls}">
-<header class="top">
 {bar}
-<div class="bar2"><a class="logo" href="index.html">baga<em>verse</em></a>
-<nav>{{NAV}}</nav></div>
-</header>
 {body}
 {scripts}
 </body>
 </html>
 """
 
-def nav(active):
+def navlinks(active):
     items = [("index.html", UI["tools"], "i"), ("about.html", UI["about"], "a")]
-    s = "".join(f'<a href="{h}"{" class=on" if active == k else ""}>{e(l)}</a>' for h, l, k in items)
+    s = "".join(f'<a href="{h}"{" class=on aria-current=page" if active == k else ""}>{e(l)}</a>' for h, l, k in items)
     return s + f'<a href="{GH}">{e(UI["github"])} ↗</a>'
 
-def row(i, t):
-    tags = "".join(f"<li>{e(x.strip())}</li>" for x in t["platform"].split("·"))
-    live = f'<a class="btn live" href="{t["live"]}">{e(UI["try"])} ↗</a>' if t.get("live") else ""
-    return f"""<article class="slide s{i % 4}" id="{t["slug"]}">
-<div class="n" aria-hidden="true">{i:02d}</div>
-<div class="body">
-<p class="grp">{e(t["group"])}</p>
-<h2>{e(t["name"])}</h2>
-<ul class="tags">{tags}</ul>
-<p class="sum">{e(t["summary"])}</p>
-<div class="cols"><section><h3>{e(UI["problem"])}</h3><p>{e(t["problem"])}</p></section>
-<section><h3>{e(UI["why"])}</h3><p>{t["why"]}</p></section></div>
-<p class="links">{live}<a class="btn" href="{t["repo"]}">{e(UI["source"])} ↗</a></p>
-</div>
-</article>"""
-
 tools = data["tools"]
+AV = 8
+def avatar(i, t):
+    return f'<span class="av a{i % AV}" aria-hidden="true">{e(t["glyph"])}</span>'
+
+def inbox_item(i, t, pre=""):
+    first = t["platform"].split("·")[0].strip()
+    return f"""<li><a class="chat" href="{pre}#{t["slug"]}">{avatar(i, t)}<span class="ct"><b>{e(t["name"])}</b><small>{e(t["summary"].replace("<", "‹"))}</small></span><span class="pf">{e(first)}</span></a></li>"""
+
+def thread(i, t):
+    tags = "".join(f"<li>{e(x.strip())}</li>" for x in t["platform"].split("·"))
+    prev_t = tools[i - 1] if i > 0 else None
+    next_t = tools[i + 1] if i + 1 < len(tools) else None
+    chips = ""
+    if prev_t: chips += f'<a href="#{prev_t["slug"]}">← {e(prev_t["name"])}</a>'
+    chips += f'<a href="#">{e(UI["all"])}</a>'
+    if next_t: chips += f'<a href="#{next_t["slug"]}">{e(next_t["name"])} →</a>'
+    live = f'<a class="lnk try" href="{t["live"]}"><span aria-hidden="true">▶</span> {e(UI["try"])}</a>' if t.get("live") else ""
+    return f"""<section class="thread" id="{t["slug"]}" aria-label="{e(t["name"])}">
+<header class="thead"><a class="back" href="#" aria-label="{e(UI["back"])}">←</a>{avatar(i, t)}
+<div class="who"><h2>{e(t["name"])}</h2><p>{e(t["group"])} · <span class="on">{e(UI["online"])}</span></p></div></header>
+<div class="msgs">
+<p class="day">{e(UI["today"])}</p>
+<div class="m in"><ul class="tags">{tags}</ul>{e(t["summary"])}</div>
+<div class="m out">{e(UI["q_problem"])}</div>
+<div class="m in"><b>{e(UI["problem"])}</b>{e(t["problem"])}</div>
+<div class="m out">{e(UI["q_why"])}</div>
+<div class="m in"><b>{e(UI["why"])}</b>{t["why"]}</div>
+<div class="m out">{e(UI["q_links"])}</div>
+<div class="m in links">{live}<a class="lnk" href="{t["repo"]}"><span aria-hidden="true">&lt;/&gt;</span> {e(UI["source"])} ↗</a></div>
+</div>
+<footer class="chips" aria-label="{e(UI["tools"])}">{chips}</footer>
+</section>"""
+
 groups = []
 for t in tools:
     if t["group"] not in groups: groups.append(t["group"])
-index_body = f"""<main class="reel" id="reel" tabindex="0" aria-label="{e(UI["tools"])}">
-<section class="slide intro"><div class="body">
-<p class="grp">{e(UI["universe"])}</p>
-<h1>{br(UI["headline"])}</h1>
-<p class="sum">{e(UI["hint"].format(n=len(tools)))}</p>
-<p class="arrow" aria-hidden="true">→</p>
-</div></section>
-{''.join(row(i+1, t) for i, t in enumerate(tools))}
-</main>
-<nav class="strip" aria-label="{e(UI["tools"])}">{''.join(f'<a href="#{t["slug"]}" title="{e(t["name"])}">{i+1:02d}</a>' for i, t in enumerate(tools))}</nav>"""
+def make_inbox(pre=""):
+    out = ""
+    for g in groups:
+        out += f'<li class="gh" role="presentation">{e(g)}</li>' + "".join(inbox_item(i, t, pre) for i, t in enumerate(tools) if t["group"] == g)
+    return out
+inbox = make_inbox()
 
-about_body = f"""<main class="about"><div class="wrap narrow sheet">
-<p class="grp">{e(UI["about"])}</p>
+index_body = f"""<div class="app">
+<aside class="side">
+<div class="sidehead"><a class="logo" href="index.html">baga<em>verse</em></a><nav>{navlinks("i")}</nav></div>
+<p class="sidehero">{br(UI["headline"])}</p>
+<p class="inbox-h">{e(UI["inbox"])} <span>{len(tools)}</span></p>
+<ul class="inbox">{inbox}</ul>
+</aside>
+<main class="threads" id="threads" data-typing="{e(UI["typing"])}" data-skip="{e(UI["skip"])}">
+<section class="thread intro" id="hello" aria-label="Bagaverse">
+<header class="thead"><a class="back" href="#" aria-label="{e(UI["back"])}">←</a><span class="av a9" aria-hidden="true">bv</span>
+<div class="who"><h2>Bagaverse</h2><p>{e(UI["profile_status"])}</p></div></header>
+<div class="msgs">
+<p class="day">{e(UI["today"])}</p>
+<div class="m in big"><h1>{br(UI["headline"])}</h1></div>
+<div class="m in">{e(UI["greeting"])}</div>
+<div class="m in">{e(UI["hint"].format(n=len(tools)))}</div>
+</div>
+</section>
+{''.join(thread(i, t) for i, t in enumerate(tools))}
+</main>
+</div>"""
+
+about_body = f"""<div class="app aboutapp">
+<aside class="side">
+<div class="sidehead"><a class="logo" href="index.html">baga<em>verse</em></a><nav>{navlinks("a")}</nav></div>
+<p class="inbox-h">{e(UI["inbox"])} <span>{len(tools)}</span></p>
+<ul class="inbox">{make_inbox("index.html")}</ul>
+</aside>
+<main class="profile"><div class="card">
+<span class="av big a9" aria-hidden="true">bv</span>
+<p class="pstat">{e(UI["profile_status"])}</p>
 <h1>{e(UI["about_h1"])}</h1>
 <p class="lead">{e(UI["about_lead"])}</p>
-<h2>{e(UI["about_why_h"])}</h2>
-<p>{e(UI["about_why_p"])}</p>
-<h2>{e(UI["about_from_h"])}</h2>
-<p>{e(UI["about_from_p"])}</p>
-<h2>{e(UI["about_how_h"])}</h2>
-<p>{e(UI["about_how_p"])}</p>
-<p><a class="btn" href="index.html">{e(UI["about_btn"])}</a></p>
-</div></main>"""
+<dl>
+<dt>{e(UI["about_why_h"])}</dt><dd>{e(UI["about_why_p"])}</dd>
+<dt>{e(UI["about_from_h"])}</dt><dd>{e(UI["about_from_p"])}</dd>
+<dt>{e(UI["about_how_h"])}</dt><dd>{e(UI["about_how_p"])}</dd>
+</dl>
+<p><a class="lnk" href="index.html">{e(UI["about_btn"])} →</a></p>
+</div></main>
+</div>"""
 
-(here / "index.html").write_text(page("Bagaverse", UI["desc_index"], index_body, "home", scripts='<script src="app.js"></script>').replace("{NAV}", nav("i")))
-(here / "about.html").write_text(page(f'{e(UI["title_about"])} · Bagaverse', UI["desc_about"], about_body, "aboutpage").replace("{NAV}", nav("a")))
+(here / "index.html").write_text(page("Bagaverse", UI["desc_index"], index_body, "home", scripts='<script src="app.js"></script>'))
+(here / "about.html").write_text(page(f'{e(UI["title_about"])} · Bagaverse', UI["desc_about"], about_body, "aboutpage"))
 print("built", len(tools), "tools,", lang)

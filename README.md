@@ -4,7 +4,7 @@ Small tools for real problems, in a look that changes every week.
 
 **Live site:** https://bagareal.github.io/bagaverse/
 
-Each card is one of my public tools: you see what it does, the problem it solves, why I made it, and links to its repo and live page.
+Each tool is one of my public tools: you see what it does, the problem it solves, why I made it, and links to its repo and live page.
 
 ## How it works
 
@@ -27,7 +27,7 @@ Open `index.html` in a browser. No server needed.
 
 ## Weekly themes
 
-The look of the site changes every Saturday at midnight, and so does its language. A scheduled task designs a new, original theme (its own layout, colours and fonts), picks a new language, rebuilds the site and pushes it to `main`. A theme can be inspired by the mood or visual style of a film, an anime, a game or any other genre, but it never uses names, characters, logos, title lettering or recognisable scenes from existing works.
+The look of the site changes every Saturday at midnight, and so does its language. A scheduled task designs a new, original theme (its own genre of website, layout, colours and fonts), picks a new language, rebuilds the site and pushes it to `main`. A theme can be inspired by the mood or visual style of a film, an anime, a game or any other genre, but it never uses names, characters, logos, title lettering or recognisable scenes from existing works.
 
 The top of every page shows the current theme and the current language.
 
@@ -41,3 +41,4 @@ The top of every page shows the current theme and the current language.
 | Galaxy | 2026-12-17 | English | [theme/galaxy.png](theme/galaxy.png) |
 | Overprint Zine | 2026-12-17 | Japanese | [theme/overprint-zine.png](theme/overprint-zine.png) |
 | Cobalt Reel | 2026-12-19 | Greek | [theme/cobalt-reel.png](theme/cobalt-reel.png) |
+| Typing Dots | 2026-12-26 | Hindi | [theme/typing-dots.png](theme/typing-dots.png) |

@@ -1,6 +1,22 @@
 {
   "themes": [
     {
+      "id": "typing-dots",
+      "name": "Typing Dots",
+      "date": "2026-12-26",
+      "screenshot": "typing-dots.png",
+      "fonts": [
+        "Baloo 2",
+        "Hind",
+        "DM Mono"
+      ],
+      "style": "A messenger app: every tool is a chat that types back its problem and story, with an inbox, typing dots and a profile screen for About.",
+      "current": true,
+      "lang": "hi",
+      "language": "Hindi",
+      "language_label": "हिन्दी (Hindi)"
+    },
+    {
       "id": "cobalt-reel",
       "name": "Cobalt Reel",
       "date": "2026-12-19",
@@ -11,7 +27,7 @@
         "JetBrains Mono"
       ],
       "style": "A horizontal reel of full-height colour frames, one giant poster per tool, scrolled sideways.",
-      "current": true,
+      "current": false,
       "lang": "el",
       "language": "Greek",
       "language_label": "Ελληνικά (Greek)"
