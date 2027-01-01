@@ -93,6 +93,9 @@
   sizeCanvas();
   if (!reduce) { raf = requestAnimationFrame(loop); document.addEventListener("visibilitychange", function () { cancelAnimationFrame(raf); if (!document.hidden) raf = requestAnimationFrame(loop); }); }
 
+  /* the page itself never scrolls: undo the browser's jump to #fragment targets */
+  function pin() { if (window.scrollY || document.body.scrollTop) { window.scrollTo(0, 0); document.body.scrollTop = 0; } }
+  window.addEventListener("scroll", pin); window.addEventListener("load", pin);
   var start = idxOf((location.hash || "#hello").slice(1));
   track.scrollLeft = start * W; onScroll(); if (!track.scrollLeft && !start) show(0, true);
 })();
