@@ -42,3 +42,4 @@ The top of every page shows the current theme and the current language.
 | Overprint Zine | 2026-12-17 | Japanese | [theme/overprint-zine.png](theme/overprint-zine.png) |
 | Cobalt Reel | 2026-12-19 | Greek | [theme/cobalt-reel.png](theme/cobalt-reel.png) |
 | Typing Dots | 2026-12-26 | Hindi | [theme/typing-dots.png](theme/typing-dots.png) |
+| Night Dial | 2027-01-02 | Finnish | [theme/night-dial.png](theme/night-dial.png) |

@@ -1,6 +1,22 @@
 {
   "themes": [
     {
+      "id": "night-dial",
+      "name": "Night Dial",
+      "date": "2027-01-02",
+      "screenshot": "night-dial.png",
+      "fonts": [
+        "Big Shoulders Display",
+        "Spectral",
+        "Space Mono"
+      ],
+      "style": "A pirate-radio receiver: drag the tuning dial and each tool is a station that crackles in from static, with a live signal scope and a service manual for About.",
+      "current": true,
+      "lang": "fi",
+      "language": "Finnish",
+      "language_label": "suomi (Finnish)"
+    },
+    {
       "id": "typing-dots",
       "name": "Typing Dots",
       "date": "2026-12-26",
@@ -11,7 +27,7 @@
         "DM Mono"
       ],
       "style": "A messenger app: every tool is a chat that types back its problem and story, with an inbox, typing dots and a profile screen for About.",
-      "current": true,
+      "current": false,
       "lang": "hi",
       "language": "Hindi",
       "language_label": "हिन्दी (Hindi)"

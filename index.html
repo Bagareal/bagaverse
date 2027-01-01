@@ -1,219 +1,155 @@
 <!doctype html>
-<html lang="hi">
+<html lang="fi">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Bagaverse</title>
-<meta name="description" content="असली समस्याओं के लिए ओपन-सोर्स औज़ार: दस्तावेज़, 3D, होमलैब और बहुत कुछ।">
+<meta name="description" content="Avoimen lähdekoodin työkaluja oikeisiin ongelmiin: asiakirjat, 3D, kotilabra ja paljon muuta.">
+<script>document.documentElement.className="js"</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&family=Hind:wght@400;500;600&family=DM+Mono:wght@500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800&family=Spectral:ital,wght@0,400;0,500;1,400&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body class="home">
-<div class="tbar"><span><i>थीम</i> Typing Dots</span><span><i>भाषा</i> हिन्दी (Hindi)</span></div>
-<div class="app">
-<aside class="side">
-<div class="sidehead"><a class="logo" href="index.html">baga<em>verse</em></a><nav><a href="index.html" class=on aria-current=page>चैट</a><a href="about.html">परिचय</a><a href="https://github.com/Bagareal">github ↗</a></nav></div>
-<p class="sidehero">असली समस्याओं के लिए<br>छोटे औज़ार।</p>
-<p class="inbox-h">चैट <span>13</span></p>
-<ul class="inbox"><li class="gh" role="presentation">AI और दस्तावेज़</li><li><a class="chat" href="#scrubline"><span class="av a0" aria-hidden="true">Sc</span><span class="ct"><b>Scrubline</b><small>PDF, Word फ़ाइलों, स्कैन और तस्वीरों से संवेदनशील शब्द सचमुच हटा देता है। सब कुछ आपके अपने डिवाइस पर रहता है।</small></span><span class="pf">डेस्कटॉप</span></a></li><li><a class="chat" href="#video-transcript"><span class="av a5" aria-hidden="true">Vt</span><span class="ct"><b>Video Transcript</b><small>YouTube वीडियो से अपने पसंदीदा AI में ट्रांसक्रिप्ट तक, बस दो टैप में।</small></span><span class="pf">Android</span></a></li><li><a class="chat" href="#contact-email-finder"><span class="av a2" aria-hidden="true">@</span><span class="ct"><b>Contact Email Finder</b><small>किसी वेबसाइट का सार्वजनिक संपर्क ईमेल ढूँढता है, जब वह छिपा हो या मुश्किल से मिले।</small></span><span class="pf">बुकमार्कलेट</span></a></li><li class="gh" role="presentation">3D और तस्वीरें</li><li><a class="chat" href="#viewer-3d"><span class="av a1" aria-hidden="true">3D</span><span class="ct"><b>Viewer-3D</b><small>ब्राउज़र में चलने वाला 3D व्यूअर, AI इमेज और वीडियो रेफ़रेंस के लिए। STEP, GLB, OBJ और STL खोलता है।</small></span><span class="pf">वेब</span></a></li><li><a class="chat" href="#step2glb"><span class="av a2" aria-hidden="true">→G</span><span class="ct"><b>STEP2GLB</b><small>बड़ी CAD फ़ाइलों के लिए STEP से GLB में बदलने वाला पोर्टेबल कन्वर्टर। न इंस्टॉल, न एडमिन अधिकार।</small></span><span class="pf">डेस्कटॉप</span></a></li><li><a class="chat" href="#wall-recolor"><span class="av a3" aria-hidden="true">Wr</span><span class="ct"><b>Wall Recolor</b><small>आपकी तस्वीरों में दीवारों का रंग किसी भी Pantone, hex या RGB रंग से बदल देता है। AI आपके ब्राउज़र में चलता है।</small></span><span class="pf">वेब</span></a></li><li class="gh" role="presentation">होमलैब</li><li><a class="chat" href="#boinc-monitor-dashboard"><span class="av a4" aria-hidden="true">Bo</span><span class="ct"><b>BOINC Monitor Dashboard</b><small>BOINC क्लाइंट के लिए वेब डैशबोर्ड: लाइव टास्क, हार्डवेयर के आँकड़े और ट्रांसफ़र का स्थायी इतिहास।</small></span><span class="pf">सेल्फ़-होस्टेड</span></a></li><li><a class="chat" href="#free-for-real"><span class="av a6" aria-hidden="true">Ff</span><span class="ct"><b>Free For Real</b><small>मुफ़्त ब्राउज़र गेम्स का संग्रह। न विज्ञापन, न भुगतान, न ट्रैकिंग।</small></span><span class="pf">वेब</span></a></li><li><a class="chat" href="#dreame-simple-app"><span class="av a7" aria-hidden="true">Dr</span><span class="ct"><b>Dreame Simple App</b><small>Dreame रोबोट वैक्यूम के लिए एक सरल ऐप: बड़े बटन, आसान शब्द, सिर्फ़ आपके शॉर्टकट।</small></span><span class="pf">Android</span></a></li><li><a class="chat" href="#asclepio"><span class="av a0" aria-hidden="true">As</span><span class="ct"><b>Asclepio</b><small>बिजली जाने के बाद लौटने पर आपके होमलैब सर्वर दोबारा चालू कर देता है।</small></span><span class="pf">होमलैब</span></a></li><li><a class="chat" href="#homie"><span class="av a1" aria-hidden="true">Ho</span><span class="ct"><b>Homie</b><small>होमलैब डैशबोर्ड, जिसमें आपकी सारी सेवाएँ एक जगह हैं।</small></span><span class="pf">सेल्फ़-होस्टेड</span></a></li><li><a class="chat" href="#myl7pro"><span class="av a3" aria-hidden="true">L7</span><span class="ct"><b>myL7PRO</b><small>MCHOSE L7 Pro माउस के लिए खुला, ऑफ़लाइन ऐप, हर प्रोग्राम के लिए अलग प्रोफ़ाइल के साथ।</small></span><span class="pf">डेस्कटॉप</span></a></li><li class="gh" role="presentation">ऑडियो</li><li><a class="chat" href="#audio-plugins"><span class="av a4" aria-hidden="true">Ap</span><span class="ct"><b>Audio Plugins</b><small>मेरे सारे ऑडियो प्लगइन एक रिपॉज़िटरी में, एक इंस्टॉलर के साथ जहाँ आप चुनते हैं कि कौन-से इंस्टॉल करने हैं। आज: Air EQ, 6-बैंड डायनेमिक EQ, और goldRack, एक वोकल चैनल स्ट्रिप।</small></span><span class="pf">macOS</span></a></li></ul>
-</aside>
-<main class="threads" id="threads" data-typing="लिख रहा है" data-skip="सब कुछ दिखाएँ">
-<section class="thread intro" id="hello" aria-label="Bagaverse">
-<header class="thead"><a class="back" href="#" aria-label="वापस">←</a><span class="av a9" aria-hidden="true">bv</span>
-<div class="who"><h2>Bagaverse</h2><p>असली समस्याओं के लिए छोटे औज़ार</p></div></header>
-<div class="msgs">
-<p class="day">आज</p>
-<div class="m in big"><h1>असली समस्याओं के लिए<br>छोटे औज़ार।</h1></div>
-<div class="m in">नमस्ते! मैं Bagaverse हूँ। ये मेरे औज़ार हैं। हर एक की अपनी चैट है, जो मन हो पूछिए।</div>
-<div class="m in">13 औज़ार, और हर एक संदेशों का जवाब देता है। कोई चैट चुनिए।</div>
-</div>
-</section>
-<section class="thread" id="scrubline" aria-label="Scrubline">
-<header class="thead"><a class="back" href="#" aria-label="वापस">←</a><span class="av a0" aria-hidden="true">Sc</span>
-<div class="who"><h2>Scrubline</h2><p>AI और दस्तावेज़ · <span class="on">ऑनलाइन</span></p></div></header>
-<div class="msgs">
-<p class="day">आज</p>
-<div class="m in"><ul class="tags"><li>डेस्कटॉप</li><li>Android</li></ul>PDF, Word फ़ाइलों, स्कैन और तस्वीरों से संवेदनशील शब्द सचमुच हटा देता है। सब कुछ आपके अपने डिवाइस पर रहता है।</div>
-<div class="m out">यह कौन-सी समस्या हल करता है?</div>
-<div class="m in"><b>समस्या</b>टेक्स्ट पर काला डिब्बा लगाने से वह मिटता नहीं: शब्द फ़ाइल के अंदर ही रहते हैं। और जब तक पक्का न हो कि दस्तावेज़ के साथ क्या-क्या जा रहा है, उन्हें AI को सुरक्षित रूप से नहीं दिया जा सकता।</div>
-<div class="m out">आपने इसे क्यों बनाया?</div>
-<div class="m in"><b>मैंने इसे क्यों बनाया</b>मैं अपने और दूसरों के दस्तावेज़ AI को देना चाहता था और भरोसा चाहता था कि उनका कोई डेटा साथ न जाए। Scrubline में छिपाया गया टेक्स्ट सिर्फ़ ढका नहीं जाता, फ़ाइल से हटा दिया जाता है।</div>
-<div class="m out">यह कहाँ मिलेगा?</div>
-<div class="m in links"><a class="lnk" href="https://github.com/Bagareal/Scrubline"><span aria-hidden="true">&lt;/&gt;</span> सोर्स कोड ↗</a></div>
-</div>
-<footer class="chips" aria-label="चैट"><a href="#">सभी चैट</a><a href="#viewer-3d">Viewer-3D →</a></footer>
-</section><section class="thread" id="viewer-3d" aria-label="Viewer-3D">
-<header class="thead"><a class="back" href="#" aria-label="वापस">←</a><span class="av a1" aria-hidden="true">3D</span>
-<div class="who"><h2>Viewer-3D</h2><p>3D और तस्वीरें · <span class="on">ऑनलाइन</span></p></div></header>
-<div class="msgs">
-<p class="day">आज</p>
-<div class="m in"><ul class="tags"><li>वेब</li></ul>ब्राउज़र में चलने वाला 3D व्यूअर, AI इमेज और वीडियो रेफ़रेंस के लिए। STEP, GLB, OBJ और STL खोलता है।</div>
-<div class="m out">यह कौन-सी समस्या हल करता है?</div>
-<div class="m in"><b>समस्या</b>कुछ कंपनियों में Claude Code जैसे डेस्कटॉप AI ऐप अब भी प्रतिबंधित हैं, इसलिए जनरेटिव AI के रेफ़रेंस के तौर पर Blender या KeyShot में बनने वाले 3D रेंडर AI की मदद से नहीं बन पाते।</div>
-<div class="m out">आपने इसे क्यों बनाया?</div>
-<div class="m in"><b>मैंने इसे क्यों बनाया</b>Viewer-3D ब्राउज़र टैब में चलता है, इसलिए कुछ इंस्टॉल नहीं करना पड़ता। एक व्यू चुनिए, मास्क के साथ तस्वीरें सहेजिए, कैमरा मूवमेंट और एनिमेशन एक्सपोर्ट कीजिए। यह ज़्यादा हाथ से करने वाला काम है, क्योंकि AI इसे चला नहीं सकता, जब तक आप रिपॉज़िटरी में पहले से मौजूद सर्वर इंस्टॉल न करें। री-स्किन के चरण <a href="https://github.com/Bagareal/myskills">मेरी बनाई स्किल्स</a> हैं: उन्हें मेरी रिपॉज़िटरी से कॉपी कीजिए या अपनी लिख लीजिए।</div>
-<div class="m out">यह कहाँ मिलेगा?</div>
-<div class="m in links"><a class="lnk try" href="https://bagareal.github.io/viewer-3D/"><span aria-hidden="true">▶</span> आज़माइए</a><a class="lnk" href="https://github.com/Bagareal/viewer-3D"><span aria-hidden="true">&lt;/&gt;</span> सोर्स कोड ↗</a></div>
-</div>
-<footer class="chips" aria-label="चैट"><a href="#scrubline">← Scrubline</a><a href="#">सभी चैट</a><a href="#step2glb">STEP2GLB →</a></footer>
-</section><section class="thread" id="step2glb" aria-label="STEP2GLB">
-<header class="thead"><a class="back" href="#" aria-label="वापस">←</a><span class="av a2" aria-hidden="true">→G</span>
-<div class="who"><h2>STEP2GLB</h2><p>3D और तस्वीरें · <span class="on">ऑनलाइन</span></p></div></header>
-<div class="msgs">
-<p class="day">आज</p>
-<div class="m in"><ul class="tags"><li>डेस्कटॉप</li><li>Viewer-3D का साथी</li></ul>बड़ी CAD फ़ाइलों के लिए STEP से GLB में बदलने वाला पोर्टेबल कन्वर्टर। न इंस्टॉल, न एडमिन अधिकार।</div>
-<div class="m out">यह कौन-सी समस्या हल करता है?</div>
-<div class="m in"><b>समस्या</b>ब्राउज़र में चलने वाला व्यूअर फ़ाइल के आकार से सीमित होता है। लगभग 100 MB के बाद STEP फ़ाइल उसके लिए बहुत भारी हो जाती है।</div>
-<div class="m out">आपने इसे क्यों बनाया?</div>
-<div class="m in"><b>मैंने इसे क्यों बनाया</b>कन्वर्ज़न में आत्मनिर्भर रहने के लिए। STEP2GLB से एक बार बदल लीजिए, पुर्ज़े अलग-अलग रखते हुए, और GLB Viewer-3D में तुरंत खुल जाती है, पुर्ज़ों की सूची और एक्सप्लोडेड व्यू के साथ।</div>
-<div class="m out">यह कहाँ मिलेगा?</div>
-<div class="m in links"><a class="lnk" href="https://github.com/Bagareal/step2glb"><span aria-hidden="true">&lt;/&gt;</span> सोर्स कोड ↗</a></div>
-</div>
-<footer class="chips" aria-label="चैट"><a href="#viewer-3d">← Viewer-3D</a><a href="#">सभी चैट</a><a href="#wall-recolor">Wall Recolor →</a></footer>
-</section><section class="thread" id="wall-recolor" aria-label="Wall Recolor">
-<header class="thead"><a class="back" href="#" aria-label="वापस">←</a><span class="av a3" aria-hidden="true">Wr</span>
-<div class="who"><h2>Wall Recolor</h2><p>3D और तस्वीरें · <span class="on">ऑनलाइन</span></p></div></header>
-<div class="msgs">
-<p class="day">आज</p>
-<div class="m in"><ul class="tags"><li>वेब</li></ul>आपकी तस्वीरों में दीवारों का रंग किसी भी Pantone, hex या RGB रंग से बदल देता है। AI आपके ब्राउज़र में चलता है।</div>
-<div class="m out">यह कौन-सी समस्या हल करता है?</div>
-<div class="m in"><b>समस्या</b>तस्वीर पर दीवार का रंग आज़माने के लिए या तो हाथ से मास्क बनाना पड़ता है, या अपनी तस्वीरें किसी के सर्वर पर भेजनी पड़ती हैं।</div>
-<div class="m out">आपने इसे क्यों बनाया?</div>
-<div class="m in"><b>मैंने इसे क्यों बनाया</b>तस्वीरें, मॉडल और रेंडरिंग सब आपके कंप्यूटर पर रहते हैं। यह दीवार ढूँढ लेता है, रोशनी और परछाइयाँ बनाए रखता है, और पूरे रिज़ॉल्यूशन में या मास्क वाली PSD के रूप में एक्सपोर्ट करता है।</div>
-<div class="m out">यह कहाँ मिलेगा?</div>
-<div class="m in links"><a class="lnk try" href="https://bagareal.github.io/Wall-Recolor/"><span aria-hidden="true">▶</span> आज़माइए</a><a class="lnk" href="https://github.com/Bagareal/Wall-Recolor"><span aria-hidden="true">&lt;/&gt;</span> सोर्स कोड ↗</a></div>
-</div>
-<footer class="chips" aria-label="चैट"><a href="#step2glb">← STEP2GLB</a><a href="#">सभी चैट</a><a href="#boinc-monitor-dashboard">BOINC Monitor Dashboard →</a></footer>
-</section><section class="thread" id="boinc-monitor-dashboard" aria-label="BOINC Monitor Dashboard">
-<header class="thead"><a class="back" href="#" aria-label="वापस">←</a><span class="av a4" aria-hidden="true">Bo</span>
-<div class="who"><h2>BOINC Monitor Dashboard</h2><p>होमलैब · <span class="on">ऑनलाइन</span></p></div></header>
-<div class="msgs">
-<p class="day">आज</p>
-<div class="m in"><ul class="tags"><li>सेल्फ़-होस्टेड</li></ul>BOINC क्लाइंट के लिए वेब डैशबोर्ड: लाइव टास्क, हार्डवेयर के आँकड़े और ट्रांसफ़र का स्थायी इतिहास।</div>
-<div class="m out">यह कौन-सी समस्या हल करता है?</div>
-<div class="m in"><b>समस्या</b>अकेले चलती BOINC मशीन को देखने के लिए हर बार BOINC Manager खोलकर दोबारा कनेक्ट करना पड़ता है, और BOINC खुद अपना इतिहास छाँट देता है।</div>
-<div class="m out">आपने इसे क्यों बनाया?</div>
-<div class="m in"><b>मैंने इसे क्यों बनाया</b>हमेशा चालू रहने वाला पेज, जिसे आप अपने नेटवर्क के किसी भी ब्राउज़र से खोल सकते हैं, ऐसे इतिहास के साथ जो कभी गायब नहीं होता।</div>
-<div class="m out">यह कहाँ मिलेगा?</div>
-<div class="m in links"><a class="lnk" href="https://github.com/Bagareal/BOINC---Monitor-Dashboard"><span aria-hidden="true">&lt;/&gt;</span> सोर्स कोड ↗</a></div>
-</div>
-<footer class="chips" aria-label="चैट"><a href="#wall-recolor">← Wall Recolor</a><a href="#">सभी चैट</a><a href="#video-transcript">Video Transcript →</a></footer>
-</section><section class="thread" id="video-transcript" aria-label="Video Transcript">
-<header class="thead"><a class="back" href="#" aria-label="वापस">←</a><span class="av a5" aria-hidden="true">Vt</span>
-<div class="who"><h2>Video Transcript</h2><p>AI और दस्तावेज़ · <span class="on">ऑनलाइन</span></p></div></header>
-<div class="msgs">
-<p class="day">आज</p>
-<div class="m in"><ul class="tags"><li>Android</li><li>डेस्कटॉप</li></ul>YouTube वीडियो से अपने पसंदीदा AI में ट्रांसक्रिप्ट तक, बस दो टैप में।</div>
-<div class="m out">यह कौन-सी समस्या हल करता है?</div>
-<div class="m in"><b>समस्या</b>किसी वीडियो को AI चैट में पहुँचाने का मतलब आमतौर पर लिंक कॉपी करना, दूसरा टूल खोलना, पेस्ट करना, टेक्स्ट कॉपी करना और अपने निर्देश फिर से लिखना होता है।</div>
-<div class="m out">आपने इसे क्यों बनाया?</div>
-<div class="m in"><b>मैंने इसे क्यों बनाया</b>YouTube में Share दबाइए और ऐप चुनिए: ट्रांसक्रिप्ट अपने-आप शुरू हो जाता है। प्रीफ़िक्स, सादा टेक्स्ट या अपनी किसी स्किल का कॉल सहेजिए, और सब कुछ सीधे Claude, ChatGPT, Gemini या Perplexity को भेजिए। न सर्वर, न अकाउंट।</div>
-<div class="m out">यह कहाँ मिलेगा?</div>
-<div class="m in links"><a class="lnk" href="https://github.com/Bagareal/video-transcript"><span aria-hidden="true">&lt;/&gt;</span> सोर्स कोड ↗</a></div>
-</div>
-<footer class="chips" aria-label="चैट"><a href="#boinc-monitor-dashboard">← BOINC Monitor Dashboard</a><a href="#">सभी चैट</a><a href="#free-for-real">Free For Real →</a></footer>
-</section><section class="thread" id="free-for-real" aria-label="Free For Real">
-<header class="thead"><a class="back" href="#" aria-label="वापस">←</a><span class="av a6" aria-hidden="true">Ff</span>
-<div class="who"><h2>Free For Real</h2><p>होमलैब · <span class="on">ऑनलाइन</span></p></div></header>
-<div class="msgs">
-<p class="day">आज</p>
-<div class="m in"><ul class="tags"><li>वेब</li></ul>मुफ़्त ब्राउज़र गेम्स का संग्रह। न विज्ञापन, न भुगतान, न ट्रैकिंग।</div>
-<div class="m out">यह कौन-सी समस्या हल करता है?</div>
-<div class="m in"><b>समस्या</b>मुफ़्त गेम्स आमतौर पर विज्ञापनों और इन-ऐप खरीदारी में लिपटे होते हैं।</div>
-<div class="m out">आपने इसे क्यों बनाया?</div>
-<div class="m in"><b>मैंने इसे क्यों बनाया</b>लिंक खोलिए और खेलिए। अकाउंट वैकल्पिक है, सिर्फ़ एक निकनेम, ईमेल नहीं, और एक बार लोड होने के बाद गेम्स ऑफ़लाइन भी चलते हैं।</div>
-<div class="m out">यह कहाँ मिलेगा?</div>
-<div class="m in links"><a class="lnk try" href="http://freeforreal.app/"><span aria-hidden="true">▶</span> आज़माइए</a><a class="lnk" href="https://github.com/Bagareal/games"><span aria-hidden="true">&lt;/&gt;</span> सोर्स कोड ↗</a></div>
-</div>
-<footer class="chips" aria-label="चैट"><a href="#video-transcript">← Video Transcript</a><a href="#">सभी चैट</a><a href="#dreame-simple-app">Dreame Simple App →</a></footer>
-</section><section class="thread" id="dreame-simple-app" aria-label="Dreame Simple App">
-<header class="thead"><a class="back" href="#" aria-label="वापस">←</a><span class="av a7" aria-hidden="true">Dr</span>
-<div class="who"><h2>Dreame Simple App</h2><p>होमलैब · <span class="on">ऑनलाइन</span></p></div></header>
-<div class="msgs">
-<p class="day">आज</p>
-<div class="m in"><ul class="tags"><li>Android</li></ul>Dreame रोबोट वैक्यूम के लिए एक सरल ऐप: बड़े बटन, आसान शब्द, सिर्फ़ आपके शॉर्टकट।</div>
-<div class="m out">यह कौन-सी समस्या हल करता है?</div>
-<div class="m in"><b>समस्या</b>मूल ऐप इतना कुछ कर सकता है कि जो सिर्फ़ &quot;बेडरूम में सफ़ाई करो&quot; कहना चाहता है, वह नक्शों, शेड्यूल और सेटिंग्स में खो जाता है, और एक गलत टैप कोई ऐसी चीज़ बदल सकता है जिसे वापस करना मुश्किल हो।</div>
-<div class="m out">आपने इसे क्यों बनाया?</div>
-<div class="m in"><b>मैंने इसे क्यों बनाया</b>यह सिर्फ़ रोज़ के काम की चीज़ें करता है: आपके सहेजे शॉर्टकट दिखाता है, साफ़ "क्या आप पक्का चाहते हैं?" के बाद एक को शुरू करता है, और रोबोट को रोकता या वापस बेस पर भेजता है। यह वही अकाउंट इस्तेमाल करता है, इसलिए मूल ऐप चलता रहता है।</div>
-<div class="m out">यह कहाँ मिलेगा?</div>
-<div class="m in links"><a class="lnk" href="https://github.com/Bagareal/dreame-simple-app"><span aria-hidden="true">&lt;/&gt;</span> सोर्स कोड ↗</a></div>
-</div>
-<footer class="chips" aria-label="चैट"><a href="#free-for-real">← Free For Real</a><a href="#">सभी चैट</a><a href="#asclepio">Asclepio →</a></footer>
-</section><section class="thread" id="asclepio" aria-label="Asclepio">
-<header class="thead"><a class="back" href="#" aria-label="वापस">←</a><span class="av a0" aria-hidden="true">As</span>
-<div class="who"><h2>Asclepio</h2><p>होमलैब · <span class="on">ऑनलाइन</span></p></div></header>
-<div class="msgs">
-<p class="day">आज</p>
-<div class="m in"><ul class="tags"><li>होमलैब</li><li>ESP32</li></ul>बिजली जाने के बाद लौटने पर आपके होमलैब सर्वर दोबारा चालू कर देता है।</div>
-<div class="m out">यह कौन-सी समस्या हल करता है?</div>
-<div class="m in"><b>समस्या</b>UPS के पीछे लगे सर्वरों को बिजली जाने का पता ही नहीं चलता, इसलिए &quot;बिजली लौटने पर चालू करें&quot; कभी चलता नहीं और शटडाउन के बाद वे बंद पड़े रहते हैं।</div>
-<div class="m out">आपने इसे क्यों बनाया?</div>
-<div class="m in"><b>मैंने इसे क्यों बनाया</b>एक छोटा ESP32, UPS पर नहीं बल्कि सामान्य दीवार के सॉकेट पर, आउटेज में सचमुच बिजली खो देता है। मेन्स लौटते ही वह बूट होकर सर्वरों को जगा देता है, NUT या किसी बंद पड़ी मशीन की मदद के बिना।</div>
-<div class="m out">यह कहाँ मिलेगा?</div>
-<div class="m in links"><a class="lnk" href="https://github.com/Bagareal/Asclepio"><span aria-hidden="true">&lt;/&gt;</span> सोर्स कोड ↗</a></div>
-</div>
-<footer class="chips" aria-label="चैट"><a href="#dreame-simple-app">← Dreame Simple App</a><a href="#">सभी चैट</a><a href="#homie">Homie →</a></footer>
-</section><section class="thread" id="homie" aria-label="Homie">
-<header class="thead"><a class="back" href="#" aria-label="वापस">←</a><span class="av a1" aria-hidden="true">Ho</span>
-<div class="who"><h2>Homie</h2><p>होमलैब · <span class="on">ऑनलाइन</span></p></div></header>
-<div class="msgs">
-<p class="day">आज</p>
-<div class="m in"><ul class="tags"><li>सेल्फ़-होस्टेड</li></ul>होमलैब डैशबोर्ड, जिसमें आपकी सारी सेवाएँ एक जगह हैं।</div>
-<div class="m out">यह कौन-सी समस्या हल करता है?</div>
-<div class="m in"><b>समस्या</b>अलग-अलग पोर्ट और टैब में बिखरी सेवाएँ, और ऐसे डैशबोर्ड जो कुछ भी बदलने के लिए कॉन्फ़िग फ़ाइलें एडिट करवाते हैं।</div>
-<div class="m out">आपने इसे क्यों बनाया?</div>
-<div class="m in"><b>मैंने इसे क्यों बनाया</b>सेवाओं और समूहों को खींचकर जोड़िए, बदलिए और क्रम में लगाइए, सब वेब इंटरफ़ेस से। यह Proxmox पर एक कमांड से इंस्टॉल हो जाता है और इसमें लॉगिन है।</div>
-<div class="m out">यह कहाँ मिलेगा?</div>
-<div class="m in links"><a class="lnk" href="https://github.com/Bagareal/homie"><span aria-hidden="true">&lt;/&gt;</span> सोर्स कोड ↗</a></div>
-</div>
-<footer class="chips" aria-label="चैट"><a href="#asclepio">← Asclepio</a><a href="#">सभी चैट</a><a href="#contact-email-finder">Contact Email Finder →</a></footer>
-</section><section class="thread" id="contact-email-finder" aria-label="Contact Email Finder">
-<header class="thead"><a class="back" href="#" aria-label="वापस">←</a><span class="av a2" aria-hidden="true">@</span>
-<div class="who"><h2>Contact Email Finder</h2><p>AI और दस्तावेज़ · <span class="on">ऑनलाइन</span></p></div></header>
-<div class="msgs">
-<p class="day">आज</p>
-<div class="m in"><ul class="tags"><li>बुकमार्कलेट</li></ul>किसी वेबसाइट का सार्वजनिक संपर्क ईमेल ढूँढता है, जब वह छिपा हो या मुश्किल से मिले।</div>
-<div class="m out">यह कौन-सी समस्या हल करता है?</div>
-<div class="m in"><b>समस्या</b>आपको किसी कंपनी तक पहुँचना है, पर साइट पर कोई दिखता ईमेल नहीं, कॉन्टैक्ट फ़ॉर्म कहीं पहुँचता नहीं, और &quot;संपर्क&quot; लिंक तीन क्लिक अंदर दबा है।</div>
-<div class="m out">आपने इसे क्यों बनाया?</div>
-<div class="m in"><b>मैंने इसे क्यों बनाया</b>यह पूरी साइट खँगालने के बजाय कुछ चुनी हुई जगहें जाँचता है, जैसे संपर्क और कानूनी पेज, फ़ुटर और साइटमैप। इससे क्लिक करने के कुछ मिनट बच जाते हैं।</div>
-<div class="m out">यह कहाँ मिलेगा?</div>
-<div class="m in links"><a class="lnk" href="https://github.com/Bagareal/Contact-Email-Finder-targeted---Bookemarklet"><span aria-hidden="true">&lt;/&gt;</span> सोर्स कोड ↗</a></div>
-</div>
-<footer class="chips" aria-label="चैट"><a href="#homie">← Homie</a><a href="#">सभी चैट</a><a href="#myl7pro">myL7PRO →</a></footer>
-</section><section class="thread" id="myl7pro" aria-label="myL7PRO">
-<header class="thead"><a class="back" href="#" aria-label="वापस">←</a><span class="av a3" aria-hidden="true">L7</span>
-<div class="who"><h2>myL7PRO</h2><p>होमलैब · <span class="on">ऑनलाइन</span></p></div></header>
-<div class="msgs">
-<p class="day">आज</p>
-<div class="m in"><ul class="tags"><li>डेस्कटॉप</li></ul>MCHOSE L7 Pro माउस के लिए खुला, ऑफ़लाइन ऐप, हर प्रोग्राम के लिए अलग प्रोफ़ाइल के साथ।</div>
-<div class="m out">यह कौन-सी समस्या हल करता है?</div>
-<div class="m in"><b>समस्या</b>माउस का रोज़ का इस्तेमाल आधिकारिक वेब ड्राइवर पर निर्भर है।</div>
-<div class="m out">आपने इसे क्यों बनाया?</div>
-<div class="m in"><b>मैंने इसे क्यों बनाया</b>एक डेस्कटॉप ऐप जो प्रोफ़ाइल, DPI, परफ़ॉर्मेंस और कीज़ संभालता है, और सामने खुले प्रोग्राम के हिसाब से प्रोफ़ाइल अपने-आप बदल देता है। नेटवर्क एक्सेस नहीं।</div>
-<div class="m out">यह कहाँ मिलेगा?</div>
-<div class="m in links"><a class="lnk" href="https://github.com/Bagareal/myL7PRO"><span aria-hidden="true">&lt;/&gt;</span> सोर्स कोड ↗</a></div>
-</div>
-<footer class="chips" aria-label="चैट"><a href="#contact-email-finder">← Contact Email Finder</a><a href="#">सभी चैट</a><a href="#audio-plugins">Audio Plugins →</a></footer>
-</section><section class="thread" id="audio-plugins" aria-label="Audio Plugins">
-<header class="thead"><a class="back" href="#" aria-label="वापस">←</a><span class="av a4" aria-hidden="true">Ap</span>
-<div class="who"><h2>Audio Plugins</h2><p>ऑडियो · <span class="on">ऑनलाइन</span></p></div></header>
-<div class="msgs">
-<p class="day">आज</p>
-<div class="m in"><ul class="tags"><li>macOS</li><li>Windows</li><li>Linux</li><li>AU, VST3</li></ul>मेरे सारे ऑडियो प्लगइन एक रिपॉज़िटरी में, एक इंस्टॉलर के साथ जहाँ आप चुनते हैं कि कौन-से इंस्टॉल करने हैं। आज: Air EQ, 6-बैंड डायनेमिक EQ, और goldRack, एक वोकल चैनल स्ट्रिप।</div>
-<div class="m out">यह कौन-सी समस्या हल करता है?</div>
-<div class="m in"><b>समस्या</b>अलग-अलग जगहों के प्लगइन का मतलब है अलग डाउनलोड, अलग इंस्टॉलर, अलग अपडेट, और यह देखने की कोई एक जगह नहीं कि आपके पास क्या-क्या है।</div>
-<div class="m out">आपने इसे क्यों बनाया?</div>
-<div class="m in"><b>मैंने इसे क्यों बनाया</b>मैं अपने प्लगइन एक साथ चाहता था: एक इंस्टॉलर जिसमें मनचाहे पर टिक करें, एक रिलीज़ पेज, और हर प्लगइन खुद बताए कि उसका अपडेट आ गया है। नए प्लगइन उसी रिपॉज़िटरी में आ जाते हैं और इंस्टॉलर उन्हें खुद उठा लेता है।</div>
-<div class="m out">यह कहाँ मिलेगा?</div>
-<div class="m in links"><a class="lnk" href="https://github.com/Bagareal/Plugins-audio"><span aria-hidden="true">&lt;/&gt;</span> सोर्स कोड ↗</a></div>
-</div>
-<footer class="chips" aria-label="चैट"><a href="#myl7pro">← myL7PRO</a><a href="#">सभी चैट</a></footer>
-</section>
+<div class="tbar"><span><i>teema</i> Night Dial</span><span><i>kieli</i> suomi (Finnish)</span></div>
+<div class="set">
+<header class="top"><a class="logo" href="index.html">baga<em>verse</em> <small>FM</small></a><nav><a href="index.html" class=on aria-current=page>asemat</a><a href="about.html">käyttöohje</a><a href="https://github.com/Bagareal">github ↗</a></nav></header>
+<main class="stage" id="stage" data-unit="MHz" data-on="Lähetyksessä" data-search="Haetaan…" data-f0="88.0" data-step="1.5">
+<section class="st intro" id="hello" data-i="0" aria-labelledby="h-hello">
+<div class="st-in">
+<div class="side"><p class="freq"><b>88.0</b> <i>MHz</i></p><p class="band2">Valmiustila</p></div>
+<div class="main">
+<h1 id="h-hello">Pieniä työkaluja<br>oikeisiin ongelmiin.</h1>
+<p class="lede">Tervetuloa Bagaversen lähetykseen. Jokainen työkalu on oma asemansa: käännä nuppia ja kuuntele.</p>
+<p class="hint">13 asemaa taajuusasteikolla. Vedä, vieritä tai paina ← → ja virittäydy.</p>
+<p class="acts"><a class="btn try" href="#scrubline"><i aria-hidden="true"></i>Ylemmäs ▶</a></p>
+</div></div></section>
+<section class="st" id="scrubline" data-i="1" aria-labelledby="h-scrubline">
+<div class="st-in">
+<div class="side"><p class="freq"><b>89.5</b> <i>MHz</i></p><p class="band2">Tekoäly ja asiakirjat</p><ul class="tags"><li>Työpöytä</li><li>Android</li></ul></div>
+<div class="main">
+<h2 id="h-scrubline">Scrubline</h2>
+<p class="lede">Poistaa arkaluonteiset sanat oikeasti PDF-, Word-, skannaus- ja kuvatiedostoista. Kaikki pysyy laitteellasi.</p>
+<div class="tx"><div><h3>Ongelma</h3><p>Tekstin peittäminen mustalla laatikolla ei poista sitä: sanat ovat yhä tiedoston sisällä. Eikä asiakirjoja voi turvallisesti antaa tekoälylle, jos ei ole varma, mitä kaikkea niiden mukana lähtee.</p></div><div><h3>Miksi tein sen</h3><p>Halusin antaa omia ja muiden asiakirjoja tekoälylle ja olla varma, ettei niiden tietoja lähde mukana. Scrublinessa sensuroitu teksti poistetaan tiedostosta, ei vain piiloteta.</p></div></div>
+<p class="acts"><a class="btn" href="https://github.com/Bagareal/Scrubline">Lähdekoodi ↗</a></p>
+<nav class="hop" aria-label="asemat"><a href="#hello">◀ Alemmas <b>Bagaverse</b></a><a class="nx" href="#video-transcript">Ylemmäs <b>Video Transcript</b> ▶</a></nav>
+</div></div></section><section class="st" id="video-transcript" data-i="2" aria-labelledby="h-video-transcript">
+<div class="st-in">
+<div class="side"><p class="freq"><b>91.0</b> <i>MHz</i></p><p class="band2">Tekoäly ja asiakirjat</p><ul class="tags"><li>Android</li><li>Työpöytä</li></ul></div>
+<div class="main">
+<h2 id="h-video-transcript">Video Transcript</h2>
+<p class="lede">YouTube-videosta litterointi suosikkitekoälyysi kahdella napautuksella.</p>
+<div class="tx"><div><h3>Ongelma</h3><p>Videon saaminen tekoälykeskusteluun tarkoittaa yleensä linkin kopiointia, toisen työkalun avaamista, liittämistä, tekstin kopiointia ja ohjeiden kirjoittamista uudelleen.</p></div><div><h3>Miksi tein sen</h3><p>Paina YouTubessa Jaa ja valitse sovellus: litterointi alkaa itsestään. Tallenna etuliitteet, pelkkä teksti tai kutsu käyttämääsi skilliin ja lähetä kaikki suoraan Claudelle, ChatGPT:lle, Geminille tai Perplexitylle. Ei palvelinta, ei tiliä.</p></div></div>
+<p class="acts"><a class="btn" href="https://github.com/Bagareal/video-transcript">Lähdekoodi ↗</a></p>
+<nav class="hop" aria-label="asemat"><a href="#scrubline">◀ Alemmas <b>Scrubline</b></a><a class="nx" href="#contact-email-finder">Ylemmäs <b>Contact Email Finder</b> ▶</a></nav>
+</div></div></section><section class="st" id="contact-email-finder" data-i="3" aria-labelledby="h-contact-email-finder">
+<div class="st-in">
+<div class="side"><p class="freq"><b>92.5</b> <i>MHz</i></p><p class="band2">Tekoäly ja asiakirjat</p><ul class="tags"><li>Kirjanmerkkiskripti</li></ul></div>
+<div class="main">
+<h2 id="h-contact-email-finder">Contact Email Finder</h2>
+<p class="lede">Löytää verkkosivuston julkisen yhteyssähköpostin, kun se on piilotettu tai vaikea löytää.</p>
+<div class="tx"><div><h3>Ongelma</h3><p>Sinun pitää tavoittaa yritys, mutta sivulla ei ole näkyvää sähköpostiosoitetta, yhteydenottolomake ei johda mihinkään ja Yhteystiedot-linkki on kolmen klikkauksen takana.</p></div><div><h3>Miksi tein sen</h3><p>Se tarkistaa pienen, kohdennetun joukon paikkoja, kuten yhteys- ja lakisivut, alatunnisteen ja sivukartan, sen sijaan että kävisi läpi koko sivuston. Se säästää muutaman minuutin klikkailua.</p></div></div>
+<p class="acts"><a class="btn" href="https://github.com/Bagareal/Contact-Email-Finder-targeted---Bookemarklet">Lähdekoodi ↗</a></p>
+<nav class="hop" aria-label="asemat"><a href="#video-transcript">◀ Alemmas <b>Video Transcript</b></a><a class="nx" href="#viewer-3d">Ylemmäs <b>Viewer-3D</b> ▶</a></nav>
+</div></div></section><section class="st" id="viewer-3d" data-i="4" aria-labelledby="h-viewer-3d">
+<div class="st-in">
+<div class="side"><p class="freq"><b>94.0</b> <i>MHz</i></p><p class="band2">3D ja kuvat</p><ul class="tags"><li>Web</li></ul></div>
+<div class="main">
+<h2 id="h-viewer-3d">Viewer-3D</h2>
+<p class="lede">Selaimessa toimiva 3D-katselin tekoälyn kuva- ja videoreferensseille. Avaa STEP-, GLB-, OBJ- ja STL-tiedostot.</p>
+<div class="tx"><div><h3>Ongelma</h3><p>Joissakin yrityksissä työpöydän tekoälysovellukset kuten Claude Code ovat yhä kiellettyjä, joten Blenderillä tai KeyShotilla tehtyjä 3D-renderöintejä generatiivisen tekoälyn referensseiksi ei voi tehdä tekoäly rinnalla.</p></div><div><h3>Miksi tein sen</h3><p>Viewer-3D toimii selaimen välilehdessä, joten mitään ei tarvitse asentaa. Valitse näkymä, tallenna kuvia maskeineen, vie kameraliikkeet ja animaatiot. Se on enemmän käsityötä, koska tekoäly ei voi ohjata sitä, ellet asenna repossa jo olevaa palvelinta. Uudelleenpinnoituksen vaiheet ovat <a href="https://github.com/Bagareal/myskills">omia skillejäni</a>: kopioi ne reposta tai kirjoita omasi.</p></div></div>
+<p class="acts"><a class="btn try" href="https://bagareal.github.io/viewer-3D/"><i aria-hidden="true"></i>Kokeile</a><a class="btn" href="https://github.com/Bagareal/viewer-3D">Lähdekoodi ↗</a></p>
+<nav class="hop" aria-label="asemat"><a href="#contact-email-finder">◀ Alemmas <b>Contact Email Finder</b></a><a class="nx" href="#step2glb">Ylemmäs <b>STEP2GLB</b> ▶</a></nav>
+</div></div></section><section class="st" id="step2glb" data-i="5" aria-labelledby="h-step2glb">
+<div class="st-in">
+<div class="side"><p class="freq"><b>95.5</b> <i>MHz</i></p><p class="band2">3D ja kuvat</p><ul class="tags"><li>Työpöytä</li><li>Viewer-3D:n kumppani</li></ul></div>
+<div class="main">
+<h2 id="h-step2glb">STEP2GLB</h2>
+<p class="lede">Kannettava STEP–GLB-muunnin suurille CAD-tiedostoille. Ei asennusta, ei järjestelmänvalvojan oikeuksia.</p>
+<div class="tx"><div><h3>Ongelma</h3><p>Selaimessa toimiva katselin on tiedoston koon armoilla. Noin 100 Mt:n jälkeen STEP-tiedosto on sille liian raskas.</p></div><div><h3>Miksi tein sen</h3><p>Jotta muunnos ei riipu muista. Muunna kerran STEP2GLB:llä osat erillään pitäen, ja GLB aukeaa Viewer-3D:ssä heti, osaluettelon ja räjäytyskuvan kanssa.</p></div></div>
+<p class="acts"><a class="btn" href="https://github.com/Bagareal/step2glb">Lähdekoodi ↗</a></p>
+<nav class="hop" aria-label="asemat"><a href="#viewer-3d">◀ Alemmas <b>Viewer-3D</b></a><a class="nx" href="#wall-recolor">Ylemmäs <b>Wall Recolor</b> ▶</a></nav>
+</div></div></section><section class="st" id="wall-recolor" data-i="6" aria-labelledby="h-wall-recolor">
+<div class="st-in">
+<div class="side"><p class="freq"><b>97.0</b> <i>MHz</i></p><p class="band2">3D ja kuvat</p><ul class="tags"><li>Web</li></ul></div>
+<div class="main">
+<h2 id="h-wall-recolor">Wall Recolor</h2>
+<p class="lede">Värjää valokuviesi seinät miksi tahansa Pantone-, hex- tai RGB-väriksi. Tekoäly toimii selaimessasi.</p>
+<div class="tx"><div><h3>Ongelma</h3><p>Seinävärin kokeilu kuvassa tarkoittaa rajausta käsin tai kuviesi lähettämistä jonkun palvelimelle.</p></div><div><h3>Miksi tein sen</h3><p>Kuvat, mallit ja renderöinti pysyvät tietokoneellasi. Työkalu löytää seinän, säilyttää valot ja varjot ja vie täydellä resoluutiolla tai PSD-tiedostona maskin kanssa.</p></div></div>
+<p class="acts"><a class="btn try" href="https://bagareal.github.io/Wall-Recolor/"><i aria-hidden="true"></i>Kokeile</a><a class="btn" href="https://github.com/Bagareal/Wall-Recolor">Lähdekoodi ↗</a></p>
+<nav class="hop" aria-label="asemat"><a href="#step2glb">◀ Alemmas <b>STEP2GLB</b></a><a class="nx" href="#boinc-monitor-dashboard">Ylemmäs <b>BOINC Monitor Dashboard</b> ▶</a></nav>
+</div></div></section><section class="st" id="boinc-monitor-dashboard" data-i="7" aria-labelledby="h-boinc-monitor-dashboard">
+<div class="st-in">
+<div class="side"><p class="freq"><b>98.5</b> <i>MHz</i></p><p class="band2">Kotilabra</p><ul class="tags"><li>Itse ylläpidetty</li></ul></div>
+<div class="main">
+<h2 id="h-boinc-monitor-dashboard">BOINC Monitor Dashboard</h2>
+<p class="lede">Verkkokojelauta BOINC-asiakkaalle: käynnissä olevat tehtävät, laitteiston tilastot ja pysyvä siirtohistoria.</p>
+<div class="tx"><div><h3>Ongelma</h3><p>Jos haluat tarkistaa koneen, jolla BOINC pyörii itsekseen, sinun on avattava BOINC Manager ja yhdistettävä uudelleen joka kerta, ja BOINC itse karsii historiansa.</p></div><div><h3>Miksi tein sen</h3><p>Aina päällä oleva sivu, jonka voi avata millä tahansa selaimella kotiverkossa, ja historia, joka ei katoa.</p></div></div>
+<p class="acts"><a class="btn" href="https://github.com/Bagareal/BOINC---Monitor-Dashboard">Lähdekoodi ↗</a></p>
+<nav class="hop" aria-label="asemat"><a href="#wall-recolor">◀ Alemmas <b>Wall Recolor</b></a><a class="nx" href="#free-for-real">Ylemmäs <b>Free For Real</b> ▶</a></nav>
+</div></div></section><section class="st" id="free-for-real" data-i="8" aria-labelledby="h-free-for-real">
+<div class="st-in">
+<div class="side"><p class="freq"><b>100.0</b> <i>MHz</i></p><p class="band2">Kotilabra</p><ul class="tags"><li>Web</li></ul></div>
+<div class="main">
+<h2 id="h-free-for-real">Free For Real</h2>
+<p class="lede">Kokoelma ilmaisia selainpelejä. Ei mainoksia, ei maksuja, ei seurantaa.</p>
+<div class="tx"><div><h3>Ongelma</h3><p>Ilmaiset pelit on yleensä kääritty mainoksiin ja sovelluksensisäisiin ostoksiin.</p></div><div><h3>Miksi tein sen</h3><p>Avaa linkki ja pelaa. Tili on vapaaehtoinen, vain nimimerkki ilman sähköpostia, ja kun pelit on ladattu, ne toimivat myös offline-tilassa.</p></div></div>
+<p class="acts"><a class="btn try" href="http://freeforreal.app/"><i aria-hidden="true"></i>Kokeile</a><a class="btn" href="https://github.com/Bagareal/games">Lähdekoodi ↗</a></p>
+<nav class="hop" aria-label="asemat"><a href="#boinc-monitor-dashboard">◀ Alemmas <b>BOINC Monitor Dashboard</b></a><a class="nx" href="#dreame-simple-app">Ylemmäs <b>Dreame Simple App</b> ▶</a></nav>
+</div></div></section><section class="st" id="dreame-simple-app" data-i="9" aria-labelledby="h-dreame-simple-app">
+<div class="st-in">
+<div class="side"><p class="freq"><b>101.5</b> <i>MHz</i></p><p class="band2">Kotilabra</p><ul class="tags"><li>Android</li></ul></div>
+<div class="main">
+<h2 id="h-dreame-simple-app">Dreame Simple App</h2>
+<p class="lede">Yksinkertaisempi sovellus Dreame-robotti-imureille: isot painikkeet, selkeät sanat, vain omat pikavalintasi.</p>
+<div class="tx"><div><h3>Ongelma</h3><p>Alkuperäisessä sovelluksessa on niin paljon, että joka haluaa vain sanoa ”imuroi makuuhuoneet”, eksyy karttojen, aikataulujen ja asetusten sekaan, ja väärä napautus voi muuttaa jotain vaikeasti peruttavaa.</p></div><div><h3>Miksi tein sen</h3><p>Se tekee vain sen, mitä päivittäin tarvitaan: listaa tallennetut pikavalintasi, käynnistää yhden selkeän ”oletko varma?” -kysymyksen jälkeen ja pysäyttää robotin tai lähettää sen takaisin telakkaan. Se käyttää samaa tiliä, joten alkuperäinen sovellus toimii edelleen.</p></div></div>
+<p class="acts"><a class="btn" href="https://github.com/Bagareal/dreame-simple-app">Lähdekoodi ↗</a></p>
+<nav class="hop" aria-label="asemat"><a href="#free-for-real">◀ Alemmas <b>Free For Real</b></a><a class="nx" href="#asclepio">Ylemmäs <b>Asclepio</b> ▶</a></nav>
+</div></div></section><section class="st" id="asclepio" data-i="10" aria-labelledby="h-asclepio">
+<div class="st-in">
+<div class="side"><p class="freq"><b>103.0</b> <i>MHz</i></p><p class="band2">Kotilabra</p><ul class="tags"><li>Kotilabra</li><li>ESP32</li></ul></div>
+<div class="main">
+<h2 id="h-asclepio">Asclepio</h2>
+<p class="lede">Herättää kotilabran palvelimet takaisin henkiin, kun sähköt palaavat katkon jälkeen.</p>
+<div class="tx"><div><h3>Ongelma</h3><p>UPS-laitteen takana olevat palvelimet eivät koskaan huomaa sähkön menneen, joten ”palauta virran palatessa” ei laukea ja ne pysyvät sammuneina sammutuksen jälkeen.</p></div><div><h3>Miksi tein sen</h3><p>Pieni ESP32 tavallisessa seinäpistorasiassa, ei UPS:ssä, menettää katkon aikana oikeasti virran. Kun verkkovirta palaa, se käynnistyy ja herättää palvelimet ilman NUT:n tai minkään mahdollisesti sammuneen koneen apua.</p></div></div>
+<p class="acts"><a class="btn" href="https://github.com/Bagareal/Asclepio">Lähdekoodi ↗</a></p>
+<nav class="hop" aria-label="asemat"><a href="#dreame-simple-app">◀ Alemmas <b>Dreame Simple App</b></a><a class="nx" href="#homie">Ylemmäs <b>Homie</b> ▶</a></nav>
+</div></div></section><section class="st" id="homie" data-i="11" aria-labelledby="h-homie">
+<div class="st-in">
+<div class="side"><p class="freq"><b>104.5</b> <i>MHz</i></p><p class="band2">Kotilabra</p><ul class="tags"><li>Itse ylläpidetty</li></ul></div>
+<div class="main">
+<h2 id="h-homie">Homie</h2>
+<p class="lede">Kotilabran kojelauta, jossa kaikki palvelusi ovat yhdessä paikassa.</p>
+<div class="tx"><div><h3>Ongelma</h3><p>Palvelut hajallaan porteissa ja välilehdissä, ja kojelaudat, jotka vaativat asetustiedostojen muokkausta aina kun haluat muuttaa jotain.</p></div><div><h3>Miksi tein sen</h3><p>Lisää, muokkaa ja järjestä palveluita ja ryhmiä vetämällä, kaikki verkkokäyttöliittymästä. Se asentuu Proxmoxiin yhdellä komennolla ja siinä on kirjautuminen.</p></div></div>
+<p class="acts"><a class="btn" href="https://github.com/Bagareal/homie">Lähdekoodi ↗</a></p>
+<nav class="hop" aria-label="asemat"><a href="#asclepio">◀ Alemmas <b>Asclepio</b></a><a class="nx" href="#myl7pro">Ylemmäs <b>myL7PRO</b> ▶</a></nav>
+</div></div></section><section class="st" id="myl7pro" data-i="12" aria-labelledby="h-myl7pro">
+<div class="st-in">
+<div class="side"><p class="freq"><b>106.0</b> <i>MHz</i></p><p class="band2">Kotilabra</p><ul class="tags"><li>Työpöytä</li></ul></div>
+<div class="main">
+<h2 id="h-myl7pro">myL7PRO</h2>
+<p class="lede">Avoin offline-sovellus MCHOSE L7 Pro -hiirelle, omalla profiililla jokaiselle ohjelmalle.</p>
+<div class="tx"><div><h3>Ongelma</h3><p>Hiiren päivittäinen käyttö riippuu virallisesta verkko-ohjaimesta.</p></div><div><h3>Miksi tein sen</h3><p>Työpöytäsovellus, joka hallitsee profiileja, DPI:tä, suorituskykyä ja näppäimiä ja vaihtaa profiilin itse sen mukaan, mikä ohjelma on etualalla. Ei verkkoyhteyttä.</p></div></div>
+<p class="acts"><a class="btn" href="https://github.com/Bagareal/myL7PRO">Lähdekoodi ↗</a></p>
+<nav class="hop" aria-label="asemat"><a href="#homie">◀ Alemmas <b>Homie</b></a><a class="nx" href="#audio-plugins">Ylemmäs <b>Audio Plugins</b> ▶</a></nav>
+</div></div></section><section class="st" id="audio-plugins" data-i="13" aria-labelledby="h-audio-plugins">
+<div class="st-in">
+<div class="side"><p class="freq"><b>107.5</b> <i>MHz</i></p><p class="band2">Ääni</p><ul class="tags"><li>macOS</li><li>Windows</li><li>Linux</li><li>AU, VST3</li></ul></div>
+<div class="main">
+<h2 id="h-audio-plugins">Audio Plugins</h2>
+<p class="lede">Kaikki äänilisäosani yhdessä repossa, yhdellä asennusohjelmalla, josta valitset mitkä asennat. Nyt: Air EQ, 6-kaistainen dynaaminen taajuuskorjain, ja goldRack, laulukanavan signaaliketju.</p>
+<div class="tx"><div><h3>Ongelma</h3><p>Eri paikoista tulevat lisäosat tarkoittavat erillisiä latauksia, erillisiä asennusohjelmia ja erillisiä päivityksiä, eikä mitään yhtä paikkaa, josta näkisi mitä on.</p></div><div><h3>Miksi tein sen</h3><p>Halusin lisäosani yhteen: yksi asennusohjelma, josta rastitat haluamasi, yksi julkaisusivu, ja jokainen lisäosa kertoo itse, kun sen oma päivitys on ulkona. Uudet lisäosat tulevat samaan repoon ja asennusohjelma poimii ne mukaan.</p></div></div>
+<p class="acts"><a class="btn" href="https://github.com/Bagareal/Plugins-audio">Lähdekoodi ↗</a></p>
+<nav class="hop" aria-label="asemat"><a href="#myl7pro">◀ Alemmas <b>myL7PRO</b></a></nav>
+</div></div></section>
 </main>
+<div class="scope" aria-hidden="true"><output class="ro"><b id="ro">88.0</b> MHz</output><canvas id="cv" height="56"></canvas><span class="led" id="led">Valmiustila</span></div>
+<div class="console">
+<div class="knob" id="knob" aria-hidden="true"><i></i></div>
+<div class="track" id="track" aria-label="Viritysasteikko"><ol class="scale"><li><span class="band">Valmiustila</span><a class="mk" href="#hello" data-i="0"><span class="gl" aria-hidden="true">bv</span><span class="nm">Bagaverse</span><span class="fq">88.0</span></a></li><li><span class="band">Tekoäly ja asiakirjat</span><a class="mk" href="#scrubline" data-i="1"><span class="gl" aria-hidden="true">Sc</span><span class="nm">Scrubline</span><span class="fq">89.5</span></a></li><li><a class="mk" href="#video-transcript" data-i="2"><span class="gl" aria-hidden="true">Vt</span><span class="nm">Video Transcript</span><span class="fq">91.0</span></a></li><li><a class="mk" href="#contact-email-finder" data-i="3"><span class="gl" aria-hidden="true">@</span><span class="nm">Contact Email Finder</span><span class="fq">92.5</span></a></li><li><span class="band">3D ja kuvat</span><a class="mk" href="#viewer-3d" data-i="4"><span class="gl" aria-hidden="true">3D</span><span class="nm">Viewer-3D</span><span class="fq">94.0</span></a></li><li><a class="mk" href="#step2glb" data-i="5"><span class="gl" aria-hidden="true">→G</span><span class="nm">STEP2GLB</span><span class="fq">95.5</span></a></li><li><a class="mk" href="#wall-recolor" data-i="6"><span class="gl" aria-hidden="true">Wr</span><span class="nm">Wall Recolor</span><span class="fq">97.0</span></a></li><li><span class="band">Kotilabra</span><a class="mk" href="#boinc-monitor-dashboard" data-i="7"><span class="gl" aria-hidden="true">Bo</span><span class="nm">BOINC Monitor Dashboard</span><span class="fq">98.5</span></a></li><li><a class="mk" href="#free-for-real" data-i="8"><span class="gl" aria-hidden="true">Ff</span><span class="nm">Free For Real</span><span class="fq">100.0</span></a></li><li><a class="mk" href="#dreame-simple-app" data-i="9"><span class="gl" aria-hidden="true">Dr</span><span class="nm">Dreame Simple App</span><span class="fq">101.5</span></a></li><li><a class="mk" href="#asclepio" data-i="10"><span class="gl" aria-hidden="true">As</span><span class="nm">Asclepio</span><span class="fq">103.0</span></a></li><li><a class="mk" href="#homie" data-i="11"><span class="gl" aria-hidden="true">Ho</span><span class="nm">Homie</span><span class="fq">104.5</span></a></li><li><a class="mk" href="#myl7pro" data-i="12"><span class="gl" aria-hidden="true">L7</span><span class="nm">myL7PRO</span><span class="fq">106.0</span></a></li><li><span class="band">Ääni</span><a class="mk" href="#audio-plugins" data-i="13"><span class="gl" aria-hidden="true">Ap</span><span class="nm">Audio Plugins</span><span class="fq">107.5</span></a></li></ol></div>
+<div class="needle" aria-hidden="true"></div>
+</div>
 </div>
 <script src="app.js"></script>
 </body>

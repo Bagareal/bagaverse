@@ -1,0 +1,118 @@
+{
+  "ui": {
+    "tools": "asemat", "about": "käyttöohje", "github": "github",
+    "theme": "teema", "language": "kieli",
+    "headline": "Pieniä työkaluja\noikeisiin ongelmiin.",
+    "hint": "{n} asemaa taajuusasteikolla. Vedä, vieritä tai paina ← → ja virittäydy.",
+    "standby": "Valmiustila",
+    "unit": "MHz",
+    "onair": "Lähetyksessä",
+    "searching": "Haetaan…",
+    "tune_down": "Alemmas", "tune_up": "Ylemmäs",
+    "dial": "Viritysasteikko",
+    "problem": "Ongelma", "why": "Miksi tein sen", "try": "Kokeile", "source": "Lähdekoodi",
+    "greeting": "Tervetuloa Bagaversen lähetykseen. Jokainen työkalu on oma asemansa: käännä nuppia ja kuuntele.",
+    "profile_status": "Pieniä työkaluja oikeisiin ongelmiin",
+    "desc_index": "Avoimen lähdekoodin työkaluja oikeisiin ongelmiin: asiakirjat, 3D, kotilabra ja paljon muuta.",
+    "desc_about": "Mikä Bagaverse on ja miksi nämä työkalut ovat olemassa.",
+    "title_about": "Käyttöohje",
+    "manual_tag": "Huolto- ja käyttöohje",
+    "fig1": "Kuva 1. Vastaanotin edestä: asteikko, nuppi ja osoitin.",
+    "about_h1": "Mikä tämä paikka on?",
+    "about_lead": "Bagaverse on hylly pieniä työkaluja. Jokainen niistä syntyi, koska törmäsin samaan ärsyttävään ongelmaan liian monta kertaa.",
+    "about_why_h": "Miksi",
+    "about_why_p": "Pidän työkaluista, jotka tekevät yhden asian ja kunnioittavat käyttäjää: ei rekisteröitymistä, ei mitään lähetetä minnekään ilman pakkoa, ja koodi on kenen tahansa luettavissa.",
+    "about_from_h": "Mistä ne tulevat",
+    "about_from_p": "Moni alkoi työstä tai kotoa: asiakirjojen antaminen tekoälylle vuotamatta tietoja, 3D-referenssien vieminen generatiivisiin työkaluihin silloin, kun työpöydän tekoälysovellukset ovat kiellettyjä, ja päätteettömän koneen seuraaminen ilman jatkuvaa uudelleenyhdistämistä.",
+    "about_how_h": "Käyttö",
+    "about_how_p": "Jokaisella työkalulla on lyhyt kuvaus, ongelma jonka se ratkaisee ja linkki lähdekoodiin. Jos työkalun voi avata selaimessa, siinä on myös Kokeile-painike. Löysitkö virheen tai onko sinulla idea? Avaa issue repossa.",
+    "about_btn": "Näytä asemat",
+    "parts": "Asemaluettelo"
+  },
+  "groups": {
+    "AI & documents": "Tekoäly ja asiakirjat",
+    "3D & images": "3D ja kuvat",
+    "Homelab": "Kotilabra",
+    "Audio": "Ääni"
+  },
+  "tools": {
+    "scrubline": {
+      "summary": "Poistaa arkaluonteiset sanat oikeasti PDF-, Word-, skannaus- ja kuvatiedostoista. Kaikki pysyy laitteellasi.",
+      "problem": "Tekstin peittäminen mustalla laatikolla ei poista sitä: sanat ovat yhä tiedoston sisällä. Eikä asiakirjoja voi turvallisesti antaa tekoälylle, jos ei ole varma, mitä kaikkea niiden mukana lähtee.",
+      "why": "Halusin antaa omia ja muiden asiakirjoja tekoälylle ja olla varma, ettei niiden tietoja lähde mukana. Scrublinessa sensuroitu teksti poistetaan tiedostosta, ei vain piiloteta.",
+      "platform": "Työpöytä · Android"
+    },
+    "viewer-3d": {
+      "summary": "Selaimessa toimiva 3D-katselin tekoälyn kuva- ja videoreferensseille. Avaa STEP-, GLB-, OBJ- ja STL-tiedostot.",
+      "problem": "Joissakin yrityksissä työpöydän tekoälysovellukset kuten Claude Code ovat yhä kiellettyjä, joten Blenderillä tai KeyShotilla tehtyjä 3D-renderöintejä generatiivisen tekoälyn referensseiksi ei voi tehdä tekoäly rinnalla.",
+      "why": "Viewer-3D toimii selaimen välilehdessä, joten mitään ei tarvitse asentaa. Valitse näkymä, tallenna kuvia maskeineen, vie kameraliikkeet ja animaatiot. Se on enemmän käsityötä, koska tekoäly ei voi ohjata sitä, ellet asenna repossa jo olevaa palvelinta. Uudelleenpinnoituksen vaiheet ovat <a href=\"https://github.com/Bagareal/myskills\">omia skillejäni</a>: kopioi ne reposta tai kirjoita omasi.",
+      "platform": "Web"
+    },
+    "step2glb": {
+      "summary": "Kannettava STEP–GLB-muunnin suurille CAD-tiedostoille. Ei asennusta, ei järjestelmänvalvojan oikeuksia.",
+      "problem": "Selaimessa toimiva katselin on tiedoston koon armoilla. Noin 100 Mt:n jälkeen STEP-tiedosto on sille liian raskas.",
+      "why": "Jotta muunnos ei riipu muista. Muunna kerran STEP2GLB:llä osat erillään pitäen, ja GLB aukeaa Viewer-3D:ssä heti, osaluettelon ja räjäytyskuvan kanssa.",
+      "platform": "Työpöytä · Viewer-3D:n kumppani"
+    },
+    "wall-recolor": {
+      "summary": "Värjää valokuviesi seinät miksi tahansa Pantone-, hex- tai RGB-väriksi. Tekoäly toimii selaimessasi.",
+      "problem": "Seinävärin kokeilu kuvassa tarkoittaa rajausta käsin tai kuviesi lähettämistä jonkun palvelimelle.",
+      "why": "Kuvat, mallit ja renderöinti pysyvät tietokoneellasi. Työkalu löytää seinän, säilyttää valot ja varjot ja vie täydellä resoluutiolla tai PSD-tiedostona maskin kanssa.",
+      "platform": "Web"
+    },
+    "boinc-monitor-dashboard": {
+      "summary": "Verkkokojelauta BOINC-asiakkaalle: käynnissä olevat tehtävät, laitteiston tilastot ja pysyvä siirtohistoria.",
+      "problem": "Jos haluat tarkistaa koneen, jolla BOINC pyörii itsekseen, sinun on avattava BOINC Manager ja yhdistettävä uudelleen joka kerta, ja BOINC itse karsii historiansa.",
+      "why": "Aina päällä oleva sivu, jonka voi avata millä tahansa selaimella kotiverkossa, ja historia, joka ei katoa.",
+      "platform": "Itse ylläpidetty"
+    },
+    "video-transcript": {
+      "summary": "YouTube-videosta litterointi suosikkitekoälyysi kahdella napautuksella.",
+      "problem": "Videon saaminen tekoälykeskusteluun tarkoittaa yleensä linkin kopiointia, toisen työkalun avaamista, liittämistä, tekstin kopiointia ja ohjeiden kirjoittamista uudelleen.",
+      "why": "Paina YouTubessa Jaa ja valitse sovellus: litterointi alkaa itsestään. Tallenna etuliitteet, pelkkä teksti tai kutsu käyttämääsi skilliin ja lähetä kaikki suoraan Claudelle, ChatGPT:lle, Geminille tai Perplexitylle. Ei palvelinta, ei tiliä.",
+      "platform": "Android · Työpöytä"
+    },
+    "free-for-real": {
+      "summary": "Kokoelma ilmaisia selainpelejä. Ei mainoksia, ei maksuja, ei seurantaa.",
+      "problem": "Ilmaiset pelit on yleensä kääritty mainoksiin ja sovelluksensisäisiin ostoksiin.",
+      "why": "Avaa linkki ja pelaa. Tili on vapaaehtoinen, vain nimimerkki ilman sähköpostia, ja kun pelit on ladattu, ne toimivat myös offline-tilassa.",
+      "platform": "Web"
+    },
+    "dreame-simple-app": {
+      "summary": "Yksinkertaisempi sovellus Dreame-robotti-imureille: isot painikkeet, selkeät sanat, vain omat pikavalintasi.",
+      "problem": "Alkuperäisessä sovelluksessa on niin paljon, että joka haluaa vain sanoa ”imuroi makuuhuoneet”, eksyy karttojen, aikataulujen ja asetusten sekaan, ja väärä napautus voi muuttaa jotain vaikeasti peruttavaa.",
+      "why": "Se tekee vain sen, mitä päivittäin tarvitaan: listaa tallennetut pikavalintasi, käynnistää yhden selkeän ”oletko varma?” -kysymyksen jälkeen ja pysäyttää robotin tai lähettää sen takaisin telakkaan. Se käyttää samaa tiliä, joten alkuperäinen sovellus toimii edelleen.",
+      "platform": "Android"
+    },
+    "asclepio": {
+      "summary": "Herättää kotilabran palvelimet takaisin henkiin, kun sähköt palaavat katkon jälkeen.",
+      "problem": "UPS-laitteen takana olevat palvelimet eivät koskaan huomaa sähkön menneen, joten ”palauta virran palatessa” ei laukea ja ne pysyvät sammuneina sammutuksen jälkeen.",
+      "why": "Pieni ESP32 tavallisessa seinäpistorasiassa, ei UPS:ssä, menettää katkon aikana oikeasti virran. Kun verkkovirta palaa, se käynnistyy ja herättää palvelimet ilman NUT:n tai minkään mahdollisesti sammuneen koneen apua.",
+      "platform": "Kotilabra · ESP32"
+    },
+    "homie": {
+      "summary": "Kotilabran kojelauta, jossa kaikki palvelusi ovat yhdessä paikassa.",
+      "problem": "Palvelut hajallaan porteissa ja välilehdissä, ja kojelaudat, jotka vaativat asetustiedostojen muokkausta aina kun haluat muuttaa jotain.",
+      "why": "Lisää, muokkaa ja järjestä palveluita ja ryhmiä vetämällä, kaikki verkkokäyttöliittymästä. Se asentuu Proxmoxiin yhdellä komennolla ja siinä on kirjautuminen.",
+      "platform": "Itse ylläpidetty"
+    },
+    "contact-email-finder": {
+      "summary": "Löytää verkkosivuston julkisen yhteyssähköpostin, kun se on piilotettu tai vaikea löytää.",
+      "problem": "Sinun pitää tavoittaa yritys, mutta sivulla ei ole näkyvää sähköpostiosoitetta, yhteydenottolomake ei johda mihinkään ja Yhteystiedot-linkki on kolmen klikkauksen takana.",
+      "why": "Se tarkistaa pienen, kohdennetun joukon paikkoja, kuten yhteys- ja lakisivut, alatunnisteen ja sivukartan, sen sijaan että kävisi läpi koko sivuston. Se säästää muutaman minuutin klikkailua.",
+      "platform": "Kirjanmerkkiskripti"
+    },
+    "myl7pro": {
+      "summary": "Avoin offline-sovellus MCHOSE L7 Pro -hiirelle, omalla profiililla jokaiselle ohjelmalle.",
+      "problem": "Hiiren päivittäinen käyttö riippuu virallisesta verkko-ohjaimesta.",
+      "why": "Työpöytäsovellus, joka hallitsee profiileja, DPI:tä, suorituskykyä ja näppäimiä ja vaihtaa profiilin itse sen mukaan, mikä ohjelma on etualalla. Ei verkkoyhteyttä.",
+      "platform": "Työpöytä"
+    },
+    "audio-plugins": {
+      "summary": "Kaikki äänilisäosani yhdessä repossa, yhdellä asennusohjelmalla, josta valitset mitkä asennat. Nyt: Air EQ, 6-kaistainen dynaaminen taajuuskorjain, ja goldRack, laulukanavan signaaliketju.",
+      "problem": "Eri paikoista tulevat lisäosat tarkoittavat erillisiä latauksia, erillisiä asennusohjelmia ja erillisiä päivityksiä, eikä mitään yhtä paikkaa, josta näkisi mitä on.",
+      "why": "Halusin lisäosani yhteen: yksi asennusohjelma, josta rastitat haluamasi, yksi julkaisusivu, ja jokainen lisäosa kertoo itse, kun sen oma päivitys on ulkona. Uudet lisäosat tulevat samaan repoon ja asennusohjelma poimii ne mukaan.",
+      "platform": "macOS · Windows · Linux · AU, VST3"
+    }
+  }
+}
